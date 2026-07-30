@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Asheville &amp; Highlands · A Family Field Guide</title>
-<meta name="description" content="A Western North Carolina field guide built for one family: free and cheap things to do with a small kid in Asheville and on the Highlands plateau, self-care that costs nothing, outings that work for a grandmother who can't hike, the once-a-year treats worth asking Grandpa for, dog-friendly ground, and the money layer nobody puts in a guide.">
+<meta name="description" content="A Western North Carolina field guide built for one family: free and cheap things to do with a small kid in Asheville and on the Highlands plateau, self-care that costs nothing, grandma-friendly outings for time together, the once-a-year treats worth asking Grandpa for, dog-friendly ground, and the money layer nobody puts in a guide.">
 <style>
 /* ===========================================================
    Asheville & Highlands family field guide: design system
@@ -171,6 +171,7 @@ h3 { font-family: var(--serif); color: var(--navy); font-size: 1.25rem; margin: 
 .tag.dog    { background:#f3e9dc; color:#7d5a2f; border-color:#e2cfae; }
 .tag.date   { background:#fdeaee; color:#c04a6b; border-color:#f5c9d4; }
 .tag.indoor { background:#e8f1f2; color:#2b6f78; border-color:#c7e0e3; }
+.tag.slide  { background:#fdeef2; color:#a8365c; border-color:#f3ccd8; }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]) .tag.free{background:#14331f;color:#7fd6a0;border-color:#1f5236}
   :root:not([data-theme="light"]) .tag.cheap{background:#132a44;color:#8fb8ec;border-color:#244163}
@@ -182,6 +183,7 @@ h3 { font-family: var(--serif); color: var(--navy); font-size: 1.25rem; margin: 
   :root:not([data-theme="light"]) .tag.dog{background:#33281a;color:#d9b47f;border-color:#4f3f28}
   :root:not([data-theme="light"]) .tag.date{background:#3a1a24;color:#eb9bb4;border-color:#57293a}
   :root:not([data-theme="light"]) .tag.indoor{background:#122c30;color:#79c8d1;border-color:#1d474e}
+  :root:not([data-theme="light"]) .tag.slide{background:#3a1a26;color:#f0a0bb;border-color:#582a3c}
 }
 :root[data-theme="dark"] .tag.free{background:#14331f;color:#7fd6a0;border-color:#1f5236}
 :root[data-theme="dark"] .tag.cheap{background:#132a44;color:#8fb8ec;border-color:#244163}
@@ -193,6 +195,7 @@ h3 { font-family: var(--serif); color: var(--navy); font-size: 1.25rem; margin: 
 :root[data-theme="dark"] .tag.dog{background:#33281a;color:#d9b47f;border-color:#4f3f28}
 :root[data-theme="dark"] .tag.date{background:#3a1a24;color:#eb9bb4;border-color:#57293a}
 :root[data-theme="dark"] .tag.indoor{background:#122c30;color:#79c8d1;border-color:#1d474e}
+:root[data-theme="dark"] .tag.slide{background:#3a1a26;color:#f0a0bb;border-color:#582a3c}
 
 /* ---------- Callout ---------- */
 .callout { border-left: 4px solid var(--coral); background: var(--sand);
@@ -200,6 +203,17 @@ h3 { font-family: var(--serif); color: var(--navy); font-size: 1.25rem; margin: 
 .callout.tip { border-color: var(--teal); }
 .callout.warn { border-color: var(--gold); }
 .callout strong { color: var(--navy); }
+
+/* ---------- "What to say on the phone" line ---------- */
+.ask { margin-top: 10px; padding: 10px 13px; border-radius: 9px;
+  background: #fdeef2; border-left: 4px solid var(--coral);
+  font-size: .88rem; color: var(--ink); }
+.ask b { color: var(--coral); text-transform: uppercase; letter-spacing: .08em;
+  font-size: .68rem; display: block; margin-bottom: 3px; }
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) .ask { background:#33141f; }
+}
+:root[data-theme="dark"] .ask { background:#33141f; }
 
 /* ---------- Access note (for Grandma entries) ---------- */
 .access { margin-top: 10px; padding: 9px 12px; border-radius: 9px;
@@ -340,7 +354,7 @@ html{scroll-padding-top:118px;}
 .homeintro{font-size:1.05rem;color:var(--ink-soft);max-width:64ch;margin:2px 0 18px;}
 .nowline{margin:14px 0 0;font-size:.95rem;color:var(--coral-2);font-weight:600;}
 
-/* ---------- Two home bases + rings ---------- */
+/* ---------- The two towns + rings ---------- */
 .bases{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:22px 0 6px;}
 @media(max-width:760px){.bases{grid-template-columns:1fr;}}
 .base{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--teal);
@@ -429,7 +443,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
 <header class="topbar">
   <div class="wrap">
     <a class="brand" href="#home">🏔️ Asheville &amp; Highlands <span class="dot">·</span> A Family Field Guide</a>
-    <nav class="navlinks"><a href="#home">Start</a><a href="#pick">Decide for Me</a><a href="#now">This Week</a><a href="#ash">Hunter · Asheville</a><a href="#high">Hunter · Highlands</a><a href="#trip">Day Trips</a><a href="#rain">Rainy Days</a><a href="#lau">For Laura</a><a href="#gran">Grandma</a><a href="#gpa">Grandpa</a><a href="#dog">Monty</a><a href="#cal">Calendar</a><a href="#help">Money &amp; Help</a></nav>
+    <nav class="navlinks"><a href="#home">Start</a><a href="#pick">Decide for Me</a><a href="#now">This Week</a><a href="#ash">Hunter · Asheville</a><a href="#high">Hunter · Highlands</a><a href="#trip">Day Trips</a><a href="#rain">Rainy Days</a><a href="#make">Crafts</a><a href="#lau">For Laura</a><a href="#gran">Grandma</a><a href="#gpa">Grandpa</a><a href="#dog">Monty</a><a href="#cal">Calendar</a><a href="#help">Money &amp; Help</a></nav>
   </div>
 </header>
 
@@ -441,7 +455,8 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
     <button class="chip" data-f="cheap">Under $20</button>
     <button class="chip" data-f="ash">Asheville side</button>
     <button class="chip" data-f="high">Highlands side</button>
-    <button class="chip" data-f="gran">Works for Grandma</button>
+    <button class="chip" data-f="gran">Grandma-friendly</button>
+    <button class="chip" data-f="slide">Sliding scale</button>
     <button class="chip" data-f="dog">Dog OK</button>
     <span class="fcount" id="fcount"></span>
   </div>
@@ -453,7 +468,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
     <div class="wrap">
       <p class="eyebrow">Built for one family · Asheville &amp; Highlands, NC</p>
       <h1>Things to do, when there isn't much money and there's a five-year-old</h1>
-      <p>Two home bases two hours apart, one small kid, a grandmother who can't hike, a grandfather who sometimes treats, and a dog. Almost everything here is free or under twenty dollars, the prices are real, and where something is closed or gone since the storm it says so.</p>
+      <p>Sometimes in Asheville, sometimes in Highlands, with a small kid, time with Grandma, a grandfather who sometimes treats, and a dog. The prices here are real, the free things are free outright, and where something is closed or gone since the storm it says so.</p>
       <p class="nowline" id="nowline"></p>
     </div>
     <div class="ridge"></div>
@@ -463,7 +478,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
     <section class="section" id="home-start">
       <p class="kicker">Start here</p>
       <h2><span class="ic">🧭</span> Pick a person, or let it pick for you</h2>
-      <p class="lede">Every tab filters by free, under $20, which side of the mountain you're on, whether Grandma can manage it, and whether Monty can come. If you have no decisions left in you today, use <a href="#pick">Decide for Me</a>: it checks the real weather in both towns first.</p>
+      <p class="lede">Every tab filters by free, under $20, which side of the mountain you're on, grandma-friendly, and whether Monty can come. If you have no decisions left in you today, use <a href="#pick">Decide for Me</a>: it checks the real weather in both towns first.</p>
 
       <div class="pickgrid">
         <a class="pick" href="#pick"><span class="pic">🎲</span><span class="plabel">Decide for Me</span><span class="small">Six questions, then it picks one thing. Checks the weather in Asheville and Highlands before it answers.</span><span class="parrow">Open →</span></a>
@@ -475,7 +490,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
         <a class="pick" href="#trip"><span class="pic">🚗</span><span class="plabel">Day Trips</span><span class="small">Franklin, Cherokee, Brevard, Hendersonville, Sylva and over the line into Georgia.</span><span class="parrow">Open →</span></a>
         <a class="pick" href="#rain"><span class="pic">🌧️</span><span class="plabel">Rainy Days</span><span class="small">Everything indoors, cheapest first, with the day-of-week closures that catch people out.</span><span class="parrow">Open →</span></a>
         <a class="pick" href="#lau"><span class="pic">🌿</span><span class="plabel">For Laura</span><span class="small">The tab that isn't about Hunter. Donation yoga, quiet places, $44 massages, and who to ring on a bad night.</span><span class="parrow">Open →</span></a>
-        <a class="pick" href="#gran"><span class="pic">💜</span><span class="plabel">With Grandma</span><span class="small">Drive-up, paved, sit-down or in the water. Step counts and bathrooms named honestly.</span><span class="parrow">Open →</span></a>
+        <a class="pick" href="#gran"><span class="pic">💜</span><span class="plabel">Time with Grandma</span><span class="small">Grandma-friendly outings for the three of you. Step counts and bathrooms named honestly.</span><span class="parrow">Open →</span></a>
       </div>
       <div class="pickgrid" style="margin-top:16px">
         <a class="pick" href="#gpa"><span class="pic">🎁</span><span class="plabel">With Grandpa</span><span class="small">The once-a-year ones, with real prices, booking lead times, and every age and height rule in one table.</span><span class="parrow">Open →</span></a>
@@ -487,7 +502,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
 
     <section class="section" id="home-bases">
       <p class="kicker">How this is organised</p>
-      <h2><span class="ic">🎯</span> Two home bases, two hours apart</h2>
+      <h2><span class="ic">🎯</span> Sometimes Asheville, sometimes Highlands</h2>
       <p class="lede">This is the single most useful thing to know about the region, and it shapes the whole guide: <strong>nothing on an Asheville list is a same-day errand from Highlands</strong>. They are two separate menus, not one region. Use the filter chips at the top of any tab to see one side at a time.</p>
       <div class="bases">
         <div class="base">
@@ -539,9 +554,9 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
         <div class="profile p-ann">
           <span class="pic">💜</span>
           <h3>Anne</h3>
-          <p>No hiking, nothing strenuous. Every entry names the distance from the car, the surface, the steps and the bathroom.</p>
+          <p>Grandma-friendly outings, so the three of you can go together. Every entry names the distance from the car, the surface, the steps and the bathroom.</p>
           <ul>
-            <li>Drive-up waterfalls with the stair counts</li>
+            <li>Drive-up waterfalls, with the stair counts</li>
             <li>Flat loops, free wheelchair loans, seated shows</li>
             <li>Three popular spots ruled out on purpose</li>
           </ul>
@@ -648,7 +663,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
             <li>Book by early September; the last season sold out before Halloween.</li>
             <li>Off-peak coach, $50.85 adult and $33.52 for Hunter.</li>
             <li>Pyjamas, cocoa, the story read aloud, a silver bell each.</li>
-            <li>Everyone sits the whole time, so Anne comes too.</li>
+            <li>Book off-peak coach; peak dates and Christmas Eve cost more.</li>
           </ol>
           <span class="pbcost">About $85 for two</span>
         </div>
@@ -670,7 +685,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
       <h2><span class="ic">✓</span> How to trust this</h2>
       <div class="callout"><strong>Call before you drive.</strong> This was compiled on 29 July 2026 from town, county, parks, library and venue sources. Prices and hours are quoted from the operator's own page wherever one could be read; where a site blocked reading or contradicted itself, the entry says so and tells you who to ring. Nothing here is invented to fill a gap, and the <a href="#help">Money &amp; Help</a> tab ends with a list of the things that really could not be confirmed rather than a plausible guess.</div>
       <div class="callout warn"><strong>Hurricane Helene changed the map, and most guides haven't caught up.</strong> Asheville's riverfront parks are still closed and derelict with a rebuild that does not start construction until 2027. Both of the city's permanent dog parks are closed. The Health Adventure closed in 2013 and is never coming back. Carolina Nights in Maggie Valley appears closed. Highlands Food &amp; Wine is cancelled. Every one of those still shows up in search results as open, and each one is flagged in place in the tab where you'd look for it.</div>
-      <p class="small">Written for one family and nobody else. Hunter's age is never stated anywhere; where a venue has an age or height minimum, the venue's own rule is quoted instead. Waterfall safety is not a formality here: the Forest Service's own words are that wet rocks are slick and a slip above a waterfall can be fatal. Hold hands at every overlook.</p>
+      <p class="small">Written for one family and nobody else. Where a venue has an age or height minimum, the venue's own rule is quoted rather than assumed. Waterfall safety is not a formality here: the Forest Service's own words are that wet rocks are slick and a slip above a waterfall can be fatal. Hold hands at every overlook.</p>
     </section>
   </div>
 </section>
@@ -828,7 +843,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <h4>The two Read to a Dog sessions</h4>
           <p class="where">📍 East Asheville, 3 Avon Rd (828-250-4738) · North Asheville · Tuesdays 4:00–5:00pm</p>
           <p>Worth calling out separately because it is the single best free thing on the list for a child who is just starting to read. She reads out loud to a certified therapy dog that does not correct her, does not sigh, and does not look at the clock. Freya is at East Asheville, Amani at North Asheville, both Tuesdays at 4:00.</p>
-          <div class="meta"><span class="tag free">Free</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span><span class="tag indoor">Indoor</span></div>
+          <div class="meta"><span class="tag slide">Museums for All</span><span class="tag free">Free</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span><span class="tag indoor">Indoor</span></div>
         </div>
         <div class="card">
           <h4>Check the calendar before you drive</h4>
@@ -956,7 +971,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <p>A real children's museum built for exactly this age. Walk-up is $12 for adults and $12 for children, $4 for infants. Open Monday to Saturday 9:00–5:00, closed Sundays.</p>
           <p><strong>The budget headline, and it is the best single value in this guide:</strong> their <strong>Access for All</strong> programme gives <strong>free admission to Western NC families holding an EBT or WIC card, covering up to six family members</strong>. Ask at the front desk and bring the card. It's also on the ZOOM Pass list, so a Buncombe library card is the other free route.</p>
           <p><strong>Pair it with Anne:</strong> Hendersonville's Main Street is flat, paved and lined with benches. Museum for Hunter, sit-down lunch and a shaded bench for Anne, no hills anywhere. Team ECCO's aquarium is two blocks away.</p>
-          <div class="meta"><span class="tag free">Free w/ EBT or WIC</span><span class="tag cheap">or $12</span><span class="tag ash">Asheville side</span><span class="tag gran">Grandma too</span><span class="tag kid">Hunter</span><span class="tag indoor">Indoor</span></div>
+          <div class="meta"><span class="tag slide">EBT / WIC</span><span class="tag free">Free w/ EBT or WIC</span><span class="tag cheap">or $12</span><span class="tag ash">Asheville side</span><span class="tag gran">Grandma too</span><span class="tag kid">Hunter</span><span class="tag indoor">Indoor</span></div>
         </div>
         <div class="card">
           <h4>Carl Sandburg Home: free house, free goats</h4>
@@ -1163,11 +1178,14 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <div class="meta"><span class="tag free">Free</span><span class="tag high">Highlands</span><span class="tag kid">Hunter</span><span class="tag indoor">Indoor</span></div>
         </div>
         <div class="card">
-          <h4>Tinker Time for Tots</h4>
-          <p class="where">📍 The Literacy &amp; Learning Center, 675 S 4th St · (828) 526-0863 · free</p>
-          <p>A free preschool workshop, 11:00am to noon, no registration, just turn up. Their Pre-K director reads a book, runs a related activity, then free play, and <strong>the whole point is showing parents how to turn household junk into learning at home</strong>, which is exactly the right idea when money is tight.</p>
-          <p>It runs on scattered Wednesdays through the summer rather than weekly. The centre also runs Adventure Camp on some summer days and free ESL classes in the evening, so ask about the autumn schedule while you're there.</p>
-          <div class="meta"><span class="tag free">Free</span><span class="tag high">Highlands</span><span class="tag kid">Hunter</span><span class="tag indoor">Indoor</span></div>
+          <h4>The Literacy &amp; Learning Center: everything free</h4>
+          <p class="where">📍 675 S 4th St, Highlands · (828) 526-0863 · Mon–Fri 9:30am–5:30pm · Info@TheLiteracyandLearningCenter.org</p>
+          <p><strong>The most useful building in Highlands for this family, and every single programme is free of charge.</strong> Not discounted, not sliding scale. Free.</p>
+          <p>What they run: a <strong>free Pre-K programme</strong> for ages 3 to 4, <strong>after-school programmes</strong>, <strong>summer camps</strong>, maths test prep and science activities, free <strong>ESL classes</strong>, and bilingual parent resources. Registration for Pre-K is on their website.</p>
+          <p><strong>They also administer Dolly Parton's Imagination Library for Macon County</strong>, which posts a free book to a child every month from birth to age five. If Hunter isn't signed up, this is a two-minute call.</p>
+          <p><strong>Tinker Time for Tots</strong> is their drop-in preschool workshop, 11:00am to noon on scattered Wednesdays, no registration. Their Pre-K director reads a book, runs an activity, then free play, and the point is showing parents how to turn household junk into learning at home.</p>
+          <p class="small">After-school care and summer camp at no cost, in town, is the single biggest childcare lever on the plateau. Ask what's enrolling now.</p>
+          <div class="meta"><span class="tag free">All free</span><span class="tag high">Highlands</span><span class="tag kid">Hunter</span><span class="tag indoor">Indoor</span></div>
         </div>
         <div class="card">
           <h4>The Bascom's free half</h4>
@@ -1175,7 +1193,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <p>All exhibitions are free. The three free things actually worth using with a small child: the <strong>Read2Me Story Walk</strong> along the Bascom Nature Trail, where a children's book is posted page by page along an outdoor path (free, no booking, works at stroller pace); <strong>Take &amp; Make</strong> art packets to take home; and <strong>Community Day</strong>, a full free day of family art activities that runs once each summer.</p>
           <p><strong>Ask for the scholarship by name.</strong> Paid youth classes and Kids Clay Camp run through the summer, and there are scholarships sponsored by the Cullasaja Women's Outreach specifically so cost doesn't exclude anyone. The online price list won't mention them.</p>
           <p class="small">Exhibitions and shop Tuesday to Saturday 10:00–5:00; Studio Barn Monday to Saturday 10:00–5:00 and Sunday noon–5:00.</p>
-          <div class="meta"><span class="tag free">Free</span><span class="tag high">Highlands</span><span class="tag kid">Hunter</span><span class="tag gran">Grandma too</span><span class="tag indoor">Indoor</span></div>
+          <div class="meta"><span class="tag slide">Scholarships</span><span class="tag free">Free</span><span class="tag high">Highlands</span><span class="tag kid">Hunter</span><span class="tag gran">Grandma too</span><span class="tag indoor">Indoor</span></div>
         </div>
         <div class="card">
           <h4>Free concerts, twice a week, all summer</h4>
@@ -1184,6 +1202,22 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <p><strong>Two ice cream shops are walkable from the park:</strong> Summit Sweet at 173 Main (29 flavours, scoops in warm waffles) and Kilwins at 341 Main, open daily until 10:00pm. Neither publishes prices; ask for a kid scoop.</p>
           <p class="small">Don't promise a playground at Founders Park. It has a pavilion, lawn, restrooms and Wi-Fi, but a play structure couldn't be confirmed. Call Parks &amp; Rec on (828) 526-3556.</p>
           <div class="meta"><span class="tag free">Free</span><span class="tag high">Highlands</span><span class="tag kid">Hunter</span><span class="tag gran">Grandma too</span><span class="tag dog">Dog OK</span></div>
+        </div>
+        <div class="card">
+          <h4>Boys &amp; Girls Club of the Plateau: membership is free</h4>
+          <p class="where">📍 558 Frank Allen Rd, Cashiers · (828) 743-2775 · Highlands campus too · <strong>free</strong></p>
+          <p><strong>The strongest afterschool answer on the plateau, and it costs nothing.</strong> Their own wording: membership is free. Serves kindergarten through 12, and it's the only five-day-a-week afterschool programme in southern Jackson County. A Highlands campus opened for the 2024-25 school year.</p>
+          <p>Seventy per cent of member families report household income below $30,000, so this is squarely built for the circumstances rather than being a nice-to-have.</p>
+          <p class="small">Ask about the waiting list for the Highlands campus specifically when you call.</p>
+          <div class="meta"><span class="tag free">Free membership</span><span class="tag high">Highlands</span><span class="tag kid">Hunter</span><span class="tag indoor">Indoor</span></div>
+        </div>
+        <div class="card">
+          <h4>Highlands Rec Camp, with the actual hourly rate</h4>
+          <p class="where">📍 600 N 4th St, Highlands · (828) 526-3556 · <strong>ages 5 to 12</strong></p>
+          <p>Monday to Friday, 8:00am to 5:30pm, and the pricing is unusually flexible: <strong>$3.00 an hour per child, $2.00 an hour for each extra child, or $100 a week prepaid</strong> ($50 for each additional child). <strong>Drop-in is accepted</strong> once you have a registration on file, which is rare and useful when work is unpredictable.</p>
+          <p>Field trips carry a small extra charge.</p>
+          <p><strong>Worth one question when you ring:</strong> the town publishes a "Scholarship Applications" page but doesn't say what it covers. Ask whether any of it applies to Rec Camp or the pool.</p>
+          <div class="meta"><span class="tag cheap">$3/hour or $100/week</span><span class="tag high">Highlands</span><span class="tag kid">Ages 5–12</span></div>
         </div>
         <div class="card">
           <h4>Kids Hike Highlands passport</h4>
@@ -1398,8 +1432,9 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
 
     <div class="onething">
       <p class="otk">The cheapest strong day on this tab</p>
-      <h3>Brevard's white squirrels, then the fish hatchery. Both free.</h3>
-      <p>Park at Boshamer Gymnasium on the Brevard College campus and walk along King Creek: white squirrels make up close to a third of the town's squirrel population and the town has been a sanctuary by ordinance since 1986. Then drive twenty minutes to the <strong>Pisgah Center for Wildlife Education</strong>, where 54 raceways of trout boil to the surface when you feed them. <strong>Bring quarters for the fish-food dispensers.</strong> That is the whole magic, and it costs a dollar. Ring (828) 877-4423 the same morning: the hatchery has been slated for demolition and rebuild in 2026-27, and reported days of the week disagree.</p>
+      <h3>Brevard's white squirrels, and they cost nothing</h3>
+      <p>Park at Boshamer Gymnasium on the Brevard College campus and walk along King Creek. White squirrels make up close to a third of the town's squirrel population, and the town has been a sanctuary by ordinance since 1986, so it is illegal to hunt or trap them. Silvermont and Franklin Park on East Main have them in smaller numbers, and Silvermont has a playground and a lawn.</p>
+      <p>Flat, paved, dog-walkable and free, which makes it a rare outing that works for Grandma too. They are wild animals, so sightings aren't guaranteed, but a third of the population is a good hit rate.</p>
     </div>
 
     <nav class="toc">
@@ -1502,11 +1537,12 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
       <h2><span class="ic">🐿️</span> Brevard and the Pisgah corridor</h2>
       <div class="grid cols-2">
         <div class="card">
-          <h4>Pisgah Center for Wildlife Education and fish hatchery</h4>
-          <p class="where">📍 1401 Fish Hatchery Rd, Pisgah Forest · (828) 877-4423 · 55 min from Asheville, 1½ hr from Highlands · free</p>
-          <p>Free, and the best value of any outing in this guide. Fifty-four raceways of trout you can watch boil to the surface, five large aquariums of North Carolina aquatic habitats, and short flat nature trails beside the Davidson River. <strong>Bring quarters for the fish-food dispensers.</strong></p>
-          <p><strong>Call the same morning.</strong> Reported hours are 8:00am–4:45pm with hatchery access possibly shutting around 3:00, and sources disagree on which days of the week. More importantly, the hatchery has been slated for demolition and rebuild in 2026-27, so confirm it's still operating before making the drive.</p>
-          <div class="meta"><span class="tag free">Free</span><span class="tag ash">Asheville</span><span class="tag gran">Grandma too</span><span class="tag kid">Hunter</span></div>
+          <h4>The fish hatchery: closed, and not coming back soon</h4>
+          <p class="where">📍 Pisgah Forest · <strong>do not drive out</strong></p>
+          <p>This one gets recommended constantly and it is worth knowing why it's off the list. The <strong>Pisgah Center for Wildlife Education building was destroyed by flooding in 2021</strong> (Tropical Storm Fred, not Helene) and the Wildlife Resources Commission <strong>voted not to rebuild it</strong>, moving to a mobile programme instead. Every page for it on the state site now returns an error.</p>
+          <p>And the trout raceways next door, the actual draw for a small child, are gone too for now: the <strong>Bobby N. Setzer hatchery is closed for major renovation from 2026 through late 2027 or into 2028</strong>.</p>
+          <p><strong>So budget nothing for it and don't make the drive.</strong> If someone tells you to go and feed the trout with a handful of quarters, they're describing something that isn't there at the moment.</p>
+          <div class="meta"><span class="tag ash">Asheville side</span></div>
         </div>
         <div class="card">
           <h4>The white squirrels</h4>
@@ -1533,8 +1569,8 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
         <div class="card">
           <h4>Cradle of Forestry</h4>
           <p class="where">📍 11250 Pisgah Hwy · (828) 877-3130 · $12 adult, $6 child 4–12, free under 4</p>
-          <p>Paved interpretive trails with historic buildings, <strong>a 1914 Climax steam locomotive children can climb aboard</strong>, a firefighting helicopter simulator, a crawl-under-the-forest-floor exhibit and a free Junior Ranger booklet. The paved loops make it workable for Anne.</p>
-          <p><strong>Two ways to pay less:</strong> it's on the Buncombe ZOOM Pass list, and America the Beautiful federal passholders plus up to three guests pay half ($6 / $3). If Grandpa has a federal parks pass, bring him.</p>
+          <p>Paved interpretive trails with historic buildings, <strong>a 1914 Climax steam locomotive children can climb aboard</strong>, a firefighting helicopter simulator, a crawl-under-the-forest-floor exhibit and a free Junior Ranger booklet. The paved loops make it easy underfoot.</p>
+          <p><strong>Two ways to pay less:</strong> it's on the Buncombe ZOOM Pass list, and America the Beautiful federal passholders plus up to three guests pay half ($6 / $3). If anyone in the family has a federal parks pass, go with them.</p>
           <p><strong>Do not use cradleofforestry.org.</strong> That domain has been taken over and now serves an unrelated offshore gambling site. Anyone searching for the Cradle and landing there could easily enter card details on a page with nothing to do with the attraction. Book through the library's ZOOM Pass, or use the US Forest Service's Pisgah Ranger District listing.</p>
           <p class="small">Listed as open daily 10:00–5:00 year-round on the operator's site, though a secondary source says April to mid-November; call if you're going in winter. The Biltmore Campus Trail is on a modified route during Helene recovery work.</p>
           <div class="meta"><span class="tag free">Free w/ ZOOM Pass</span><span class="tag cheap">or $6–$12</span><span class="tag ash">Asheville</span><span class="tag gran">Grandma too</span><span class="tag kid">Hunter</span><span class="tag indoor">Indoor</span></div>
@@ -1553,7 +1589,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <p class="where">📍 318 N Main St · (828) 697-8333 · Mon–Sat 9:00–5:00, closed Sunday</p>
           <p><strong>The budget headline of this whole guide:</strong> their Access for All programme gives <strong>free admission to Western NC families holding an EBT or WIC card, covering up to six family members</strong>. Ask at the front desk and bring the card. It's also on the Buncombe ZOOM Pass list.</p>
           <p>Otherwise $12 per person, adult or child, $4 for infants. Hands-on exhibit rooms aimed squarely at preschool through early primary.</p>
-          <div class="meta"><span class="tag free">Free w/ EBT or WIC</span><span class="tag cheap">or $12</span><span class="tag ash">Asheville</span><span class="tag gran">Grandma too</span><span class="tag kid">Hunter</span><span class="tag indoor">Indoor</span></div>
+          <div class="meta"><span class="tag slide">EBT / WIC</span><span class="tag free">Free w/ EBT or WIC</span><span class="tag cheap">or $12</span><span class="tag ash">Asheville</span><span class="tag gran">Grandma too</span><span class="tag kid">Hunter</span><span class="tag indoor">Indoor</span></div>
         </div>
         <div class="card">
           <h4>Aquarium &amp; Shark Lab by Team ECCO</h4>
@@ -1651,7 +1687,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <div class="meta"><span class="tag mod">$25 child ride</span><span class="tag high">Highlands</span><span class="tag kid">Age 3+</span></div>
         </div>
       </div>
-      <div class="callout tip"><strong>The shortlist, if you just want the cheap strong days.</strong> Franklin's free gem museum plus the greenway playground and splash station. Oconaluftee's farm museum and river trail with the dog, $5 for parking. Lake Tomahawk, free. Brevard's white squirrels and the fish hatchery, both free. Hands On! in Hendersonville, free with an EBT or WIC card for up to six people. Tallulah Gorge's rim path and playgrounds, $10 per carload.</div>
+      <div class="callout tip"><strong>The shortlist, if you just want the cheap strong days.</strong> Franklin's free gem museum plus the greenway playground and splash station. Oconaluftee's farm museum and river trail with the dog, $5 for parking. Lake Tomahawk, free. Brevard's white squirrels, free. Hands On! in Hendersonville, free with an EBT or WIC card for up to six people. Tallulah Gorge's rim path and playgrounds, $10 per carload.</div>
     </section>
     <p class="backtop"><a href="#home">↑ All the tabs</a></p>
   </div>
@@ -1690,7 +1726,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <p><strong>Macon County Public Library, 149 Siler Farm Rd, Franklin</strong> runs a <strong>free kids' movie every Friday at 11:00am</strong>. That is the single best free wet-morning plan on the Highlands side. Mon–Thu 9:00–6:00, Fri–Sat 10:00–5:00.</p>
           <p><strong>Pack Memorial, 67 Haywood St, Asheville</strong> has a separate children's floor with a puppet stage and kid seating, and an accessible parking garage.</p>
           <p class="small">Sylva's library is open until 8:00pm on Tuesdays and Thursdays, which is the only late option out here.</p>
-          <div class="meta"><span class="tag free">Free</span><span class="tag ash">Asheville</span><span class="tag high">Highlands</span><span class="tag kid">Hunter</span><span class="tag gran">Grandma too</span><span class="tag indoor">Indoor</span></div>
+          <div class="meta"><span class="tag slide">Museums for All</span><span class="tag free">Free</span><span class="tag ash">Asheville</span><span class="tag high">Highlands</span><span class="tag kid">Hunter</span><span class="tag gran">Grandma too</span><span class="tag indoor">Indoor</span></div>
         </div>
         <div class="card">
           <h4>Franklin Gem and Mineral Museum</h4>
@@ -1747,7 +1783,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <p class="where">📍 Buncombe ZOOM Pass · buncombenc.gov/315/ZOOM-Pass</p>
           <p>Four attractions a month, free, and most of them are indoor: the Asheville Museum of Science, the Asheville Art Museum, Hands On! children's museum, <strong>Well Played Board Game Café</strong>, the Cradle of Forestry, Asheville Community Theatre and NC Stage.</p>
           <p><strong>Well Played is the underrated one on a wet afternoon</strong>, and it's the kind of place you'd never think to pay for and are glad to have free.</p>
-          <div class="meta"><span class="tag free">Free w/ card</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span><span class="tag indoor">Indoor</span></div>
+          <div class="meta"><span class="tag slide">EBT / WIC</span><span class="tag free">Free w/ card</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span><span class="tag indoor">Indoor</span></div>
         </div>
       </div>
     </section>
@@ -1888,12 +1924,306 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
     <p class="backtop"><a href="#home">↑ All the tabs</a></p>
   </div>
 </section>
+<section class="guidesec" id="make" data-guide hidden>
+  <div class="wrap">
+    <div class="guidehead">
+      <p class="kicker">Making things, on almost no money</p>
+      <h2 class="guidetitle" style="font-family:var(--serif);color:var(--navy)">Crafts with Hunter</h2>
+      <p class="homeintro">The hard part with a five-year-old is that most craft programmes start at six, seven or eight. So this tab leads with the ones that really do take her age, names the price to the dollar, and then lists the well-reviewed places that would turn her away, so you find that out here rather than at the door.</p>
+    </div>
+
+    <div class="onething">
+      <p class="otk">The cheapest real craft session in the region</p>
+      <h3>Art Start: $10, ages 4 to 12, and scholarships exist</h3>
+      <p>An hour of seasonal crafts and activities run by Henderson County Parks &amp; Rec at the Edneyville Community Center, <strong>$10 a session with all materials included</strong>, Thursdays at 10:00am. <strong>Scholarships are available</strong>, which is unusual for something already this cheap, so ask.</p>
+      <p><strong>Remaining 2026 Thursdays: August 6, 13, 20 and 27.</strong> Register at henderson.recdesk.com. Ring <strong>(828) 697-4884</strong> first to confirm the venue address: the county's own page prints 708 S Grove St, while other listings give 15 Ida Rogers Dr. Both are Hendersonville 28792.</p>
+    </div>
+
+    <nav class="toc">
+      <a href="#make-free"><span class="ic">🆓</span> Free, and she's the right age</a>
+      <a href="#make-cheap"><span class="ic">🪙</span> Under $25</a>
+      <a href="#make-call"><span class="ic">📞</span> Ring before you drive</a>
+      <a href="#make-no"><span class="ic">🚫</span> Too old for her, for now</a>
+      <a href="#make-home"><span class="ic">🏠</span> Free materials and home craft</a>
+    </nav>
+
+    <section class="section" id="make-free">
+      <p class="kicker">No money at all</p>
+      <h2><span class="ic">🆓</span> Free, and she's the right age</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <h4>Library craft sessions, both counties</h4>
+          <p class="where">📍 Buncombe (828) 250-4700 · Henderson County (828) 697-4725 · free</p>
+          <p>The most reliable free craft in the region, because it repeats every week and needs no booking. Buncombe's preschool story times are aimed at 3 to 5 year-olds and include <strong>singing, stretchers and creative activities</strong>, and the LEGO Clubs at Pack Memorial and West Asheville run weekday afternoons.</p>
+          <p><strong>Henderson County libraries go further:</strong> their preschool and family story times <strong>end with a craft kit for the child to take home</strong>, run weekly at Edneyville, Etowah, Fletcher, Green River and Mills River. Their calendar prints "Cost: Free" explicitly.</p>
+          <p class="small">Henderson's story-time schedule pauses over the summer and the August dates weren't published, so call the branch. Buncombe's full day-by-day list is on the <a href="#ash">Hunter · Asheville</a> tab.</p>
+          <div class="meta"><span class="tag free">Free</span><span class="tag ash">Asheville</span><span class="tag kid">Ages 3–5</span><span class="tag indoor">Indoor</span></div>
+        </div>
+        <div class="card">
+          <h4>Kids Zone at Hudson Library, the one that takes her</h4>
+          <p class="where">📍 554 Main St, Highlands · (828) 526-3031 · <strong>Thursdays 3:30–4:30pm</strong></p>
+          <p><strong>This is the only recurring hands-on creative session on the whole plateau that a five-year-old can join</strong>, and it's better than it first looks. Grades K to 5, so a child entering kindergarten qualifies. The library's own description: STEM, craft and art activities, with <strong>LEGO club every 3rd Thursday</strong> and <strong>Kids Zone with The Bascom every 4th Thursday</strong>.</p>
+          <p><strong>That 4th Thursday is the one to circle.</strong> It's run by The Bascom's own artist-educator, a picture book plus an art project, <strong>free</strong>, September through May. It is effectively a free Bascom art class for a child their paid programme won't take until she's six.</p>
+          <p>Family Storytime is the same day at 10:40am with no age floor, so one Thursday can hold both.</p>
+          <p class="small">The calendar prints no fee, and library children's programming here isn't charged, but the word "free" isn't printed either, so confirm on the phone. Autumn dates weren't posted yet when this was compiled.</p>
+          <div class="meta"><span class="tag free">No fee listed</span><span class="tag high">Highlands</span><span class="tag kid">Grades K–5</span><span class="tag indoor">Indoor</span></div>
+        </div>
+        <div class="card">
+          <h4>The Bascom: free to visit, but its classes start at 6</h4>
+          <p class="where">📍 323 Franklin Rd, Highlands · (828) 526-4949 · ceramics studio (828) 787-2892</p>
+          <p><strong>The galleries are always free</strong>, and the <strong>Read2Me Story Walk</strong> along the nature trail is free and works at stroller pace. Studio Barn Mon–Sat 10:00–5:00 and <strong>Sunday noon–5:00</strong>, one of very few Sunday options up there.</p>
+          <p><strong>The thing to know before you get your hopes up:</strong> every Bascom youth class and workshop has a <strong>minimum age of 6</strong>. Toad Houses and Pinch Pot Animals are $75 and ages 6+; Kids Clay Camp is $150; the wheel camp is 10+. There is no family drop-in below age 6. A five-year-old is excluded from all of it.</p>
+          <p><strong>So play it this way:</strong> their need-based assistance goes up to <strong>$650 per person per year</strong>, is rolling, needs to arrive two weeks before a class, and <strong>only asks for income documentation above $200</strong>. Apply now, and book a $75 All Ages Pottery session the month she turns six.</p>
+          <p class="small">Their free Take &amp; Make packets are still listed but the content is dated 2020-21 and reads as dormant. Community Day is annual and 2026's has passed; watch for July next year.</p>
+          <div class="meta"><span class="tag free">Galleries free</span><span class="tag slide">Up to $650 aid</span><span class="tag high">Highlands</span><span class="tag kid">Classes are 6+</span><span class="tag indoor">Indoor</span></div>
+        </div>
+        <div class="card">
+          <h4>Macon County Library, and one to skip</h4>
+          <p class="where">📍 149 Siler Farm Rd, Franklin · (828) 524-3600 · free</p>
+          <p><strong>Toddlers Rock</strong>, Mondays 10:00–10:30am, a music programme for ages 0 to 6. <strong>Family Storytime</strong>, Tuesdays 10:00–10:30am, for children 6 and under. Both fit her, both free, both 35 minutes from Highlands. They're music and story rather than craft, but they're dependable.</p>
+          <p><strong>Skip "Kids' Art with the Bascom"</strong> when it appears on their calendar. It's a good session and it's <strong>ages 8 to 12</strong>, so she doesn't qualify.</p>
+          <p class="small">Their August craft-ish programmes (a STEM challenge, colonial toys and games, a day of building) publish no age floor at all. Worth ringing to ask.</p>
+          <div class="meta"><span class="tag free">Free</span><span class="tag high">Highlands</span><span class="tag kid">Ages 0–6</span><span class="tag indoor">Indoor</span></div>
+        </div>
+        <div class="card">
+          <h4>The three LEGO clubs that actually take a five-year-old</h4>
+          <p class="where">📍 Free, materials supplied, no registration, an adult stays</p>
+          <p>Seven Buncombe branches run LEGO clubs, but most say grades K to 5, which a kindergartner meets on paper while the room skews older. <strong>Three publish an age floor she clearly clears:</strong></p>
+          <p><strong>Skyland</strong>, 260 Overlook Rd, (828) 250-6488: <strong>ages 5 and up</strong>, every other Thursday 3:30–4:30pm.<br>
+          <strong>Swannanoa</strong>, 101 W Charleston Ave, (828) 250-6486: <strong>preschool 3–5 upward</strong>, Saturdays 10:30–11:30am.<br>
+          <strong>Enka-Candler</strong>, 1404 Sand Hill Rd, (828) 250-4758: <strong>preschool 3–5 upward</strong>, monthly.</p>
+          <p class="small">Enka-Candler's page says "first Friday" but the live calendar had it on a Thursday and it didn't appear in September. Ring before driving. In Brevard, Transylvania County Library (212 S Gaston St, 828-884-3151) runs a <strong>Second Saturday Storytime and Craft, 11:00–noon, birth to 5</strong>, which is a cleaner fit than any K-5 club.</p>
+          <div class="meta"><span class="tag free">Free</span><span class="tag ash">Asheville</span><span class="tag kid">Ages 3–5 up</span><span class="tag indoor">Indoor</span></div>
+        </div>
+        <div class="card">
+          <h4>Asheville Parks &amp; Rec, and this is the best find on the tab</h4>
+          <p class="where">📍 (828) 259-5800 · register at ncashevilleweb.myvscloud.com/webtrac</p>
+          <p>The city runs art sessions in <strong>exactly her age band</strong>, which almost nothing else does. Registration opens about 30 days ahead.</p>
+          <p><strong>4th Sunday Keepsake Arts &amp; Crafts is $0.00, ages 5 to 7.99</strong>, at the Linwood Crump Shiloh Center, 121 Shiloh Rd, (828) 274-7739. Free, and she's the right age.</p>
+          <p><strong>Petite Picassos is $10 a session, ages 2 to 5.99</strong>, Mondays 10:00–11:00am at the Wesley Grant Southside Center, 285 Livingston St. "Messy play and sensory exploration," and a carer stays for the session. Contact Fallon Hyder on (828) 989-2464.</p>
+          <p><strong>Magnificent Messes is $5, ages 2 to 5.99</strong>, at the Tempie Avery Montford Center, 34 Pearson Dr. There's a $5 Toddler Spooky Crafting run on Wednesday evenings through October too.</p>
+          <p><strong>Ask about SOAR</strong>, the city's scholarship scheme: soar@ashevillenc.gov or (828) 259-5800. All residents may apply, and free or reduced lunch, SNAP, Section 8, Medicaid or SSI all count as evidence. Allow up to three weeks. It's aimed at camps and afterschool, so whether it covers a $10 drop-in is worth asking.</p>
+          <p class="small">None of these confirms clay as the material; they're general art and craft. Ask when you book if that matters.</p>
+          <div class="meta"><span class="tag free">One is free</span><span class="tag cheap">$5–$10</span><span class="tag slide">SOAR scholarships</span><span class="tag ash">Asheville</span><span class="tag kid">Ages 2–7</span></div>
+        </div>
+        <div class="card">
+          <h4>Makerspace at the Asheville Art Museum</h4>
+          <p class="where">📍 2 South Pack Square · (828) 253-3227 ext 133 · second Saturday monthly, 1:00–4:00pm</p>
+          <p>A drop-in art activity led by museum staff, <strong>no registration, all ages welcome</strong>, and <strong>children under 6 get in free</strong>. Adult admission is $20, but Buncombe County residents get 20% off, and <strong>a ZOOM Pass makes the adult ticket free too</strong>.</p>
+          <p>The Wells Fargo Art PLAYce, their intergenerational makerspace, is open during all museum hours on the same free-under-6 basis.</p>
+          <p class="small">The listing doesn't name the material each month. Ring extension 133 and ask which Saturday uses clay if that's what she's after.</p>
+          <div class="meta"><span class="tag free">Free under 6</span><span class="tag ash">Asheville</span><span class="tag kid">All ages</span><span class="tag indoor">Indoor</span></div>
+        </div>
+        <div class="card">
+          <h4>Michaels free events, with an age warning</h4>
+          <p class="where">📍 111-A River Hills Rd, Asheville (828) 299-0183 · 5 McKenna Rd, Arden (828) 684-1961</p>
+          <p>Michaels runs free in-store kids' events, and they are properly free: the live events feed carries an explicit price of $0.00, and supplies are provided. Sunday sessions are the usual slot.</p>
+          <p><strong>The catch, and it matters:</strong> every Michaels kids' programme with a stated age is <strong>6 and up</strong>, and one August session was tagged 13+. Nothing confirms a session open to a five-year-old.</p>
+          <p><strong>So ring the Arden store first</strong> and ask two things: the next Kids Club dates at that store, and the minimum age. Store-level schedules aren't published online.</p>
+          <p class="small">Michaels birthday parties are the one offering that explicitly covers ages 4–12, but they start at $149.</p>
+          <div class="meta"><span class="tag free">Free events</span><span class="tag ash">Asheville</span><span class="tag kid">Check the age</span><span class="tag indoor">Indoor</span></div>
+        </div>
+        <div class="card">
+          <h4>Free craft demonstrations at the Folk Art Center</h4>
+          <p class="where">📍 382 Blue Ridge Parkway, east Asheville · (828) 298-7928 · daily 10:00–5:00</p>
+          <p>Free craft demonstrations in the lobby, March through December, 10:00am–4:00pm: a potter, a weaver or a woodcarver actually working. Watching a real maker holds a small child far longer than a gallery does, and it's <strong>open every day including Sundays</strong>, when the libraries are shut.</p>
+          <p class="small">The demonstrations are stated as free; the Guild doesn't publish a building admission price, so it's unconfirmed rather than asserted.</p>
+          <div class="meta"><span class="tag free">Demos free</span><span class="tag ash">Asheville</span><span class="tag gran">Grandma-friendly</span><span class="tag kid">Hunter</span><span class="tag indoor">Indoor</span></div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <section class="section" id="make-cheap">
+      <p class="kicker">Ten to twenty-five dollars</p>
+      <h2><span class="ic">🪙</span> Under $25</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <h4>Brevard Clay: paint your own pottery, from $20</h4>
+          <p class="where">📍 84 E Main St, Brevard · (828) 884-2529 · daily 10:00am–6:00pm</p>
+          <p><strong>The best paint-your-own pottery option in range, and the only cheap one confirmed from a business's own current website.</strong> Projects start at $20 and go up by size, and that price <strong>includes paint, glaze, studio time and firing, with no hidden fees and no separate studio charge</strong>, which is exactly where these places usually get you.</p>
+          <p><strong>No age restriction:</strong> their own FAQ says all ages welcome. Walk in any day; you only need to call ahead for groups of eight or more. Most pieces take an hour or two.</p>
+          <p><strong>Ask for walk-in painting, not a class.</strong> Their classes are a different proposition: the After-School Clay Club is $150 for four weeks and starts at age 6, and camps run $160 to $200 a week.</p>
+          <div class="meta"><span class="tag cheap">From $20</span><span class="tag ash">Asheville side</span><span class="tag kid">All ages</span><span class="tag indoor">Indoor</span></div>
+        </div>
+        <div class="card">
+          <h4>Art Start, Henderson County Parks &amp; Rec</h4>
+          <p class="where">📍 Edneyville Community Center, Hendersonville · (828) 697-4884 · $10</p>
+          <p>An hour of seasonal crafts, <strong>$10 a session, all materials included, ages 4 to 12</strong>, Thursdays at 10:00am. <strong>Scholarships available.</strong> Remaining 2026 dates: August 6, 13, 20 and 27. Register at henderson.recdesk.com.</p>
+          <p class="small">Confirm the address when you register: the county page says 708 S Grove St, other listings say 15 Ida Rogers Dr.</p>
+          <div class="meta"><span class="tag cheap">$10</span><span class="tag slide">Scholarships</span><span class="tag ash">Asheville side</span><span class="tag kid">Ages 4–12</span><span class="tag indoor">Indoor</span></div>
+        </div>
+        <div class="card">
+          <h4>Gem flumes, which count as craft at this age</h4>
+          <p class="where">📍 Jackson Hole, 9770 Highlands Rd (828) 524-5850 · Sheffield Mine, Franklin (828) 369-8383</p>
+          <p>On the Highlands side, sifting a bucket at a covered flume is the closest thing to a hands-on making session, and it's the chamber's pick for the best rainy-day activity. <strong>Jackson Hole is 15 minutes from Highlands, open daily 10:00–4:00</strong>, and it's a stand-still activity at a fixed station, so it works for Anne as well.</p>
+          <p><strong>At Sheffield Mine in Franklin, buy the $10 salted Rainbow bucket</strong>, not the native one, so she actually finds something. About $30 for the two of you all in.</p>
+          <p class="small">Jackson Hole doesn't publish bucket prices. Ask for the cheapest one when you call.</p>
+          <div class="meta"><span class="tag cheap">$10–$30</span><span class="tag high">Highlands</span><span class="tag gran">Grandma-friendly</span><span class="tag kid">Hunter</span><span class="tag indoor">Indoor</span></div>
+        </div>
+        <div class="card">
+          <h4>Art League of Henderson County children's club</h4>
+          <p class="where">📍 Art Place Gallery, 730 Locust St, Hendersonville · $20 members, $25 non-members</p>
+          <p>"Art Club with Mrs. Royalty" is pitched at <strong>K to 2nd grade</strong>, so a kindergartner qualifies on paper. Limited to ten places.</p>
+          <p><strong>Two gaps worth knowing:</strong> they publish no phone number anywhere on their site, and no specific class dates. The gallery is open Wed–Thu 11:00–4:00 and Fri–Sat 11:00–5:00, so calling in person may be the only route. A minimum age isn't stated, only the school-grade band.</p>
+          <div class="meta"><span class="tag mod">$20–$25</span><span class="tag ash">Asheville side</span><span class="tag kid">K–2nd grade</span><span class="tag indoor">Indoor</span></div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <section class="section" id="make-call">
+      <p class="kicker">Promising, but unverified</p>
+      <h2><span class="ic">📞</span> Ring before you drive</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <h4>Claymates Pottery, Waynesville</h4>
+          <p class="where">📍 460 Hazelwood Ave, Waynesville · <strong>(828) 246-9595</strong> · second site in Dillsboro (828) 631-3133</p>
+          <p><strong>The only paint-your-own pottery anywhere in Haywood County</strong>, which is why it's here despite being unverifiable. Walk-in painting plus warm glass fusing, pieces back in about a week.</p>
+          <p><strong>What couldn't be confirmed:</strong> any price at all, the opening days (two directories disagree), and the minimum age. <strong>Their own website is offline</strong>, so everything above comes from third-party listings. That's a live question mark rather than evidence they've closed. Worth one phone call, but don't drive there on spec.</p>
+          <div class="meta"><span class="tag mod">Price unknown</span><span class="tag ash">Asheville side</span><span class="tag indoor">Indoor</span></div>
+        </div>
+        <div class="card">
+          <h4>Claying Around, south Asheville</h4>
+          <p class="where">📍 1378 Hendersonville Rd, Suite D · (828) 277-0042 · Tue–Sat, Sun 1:00–4:00, closed Mon</p>
+          <p>Pottery pieces from $10 to $150, walk-ins welcome except for the wheel, plus glass fusing, mosaics and canvas.</p>
+          <p><strong>The question that decides whether this is a $12 outing or a $30 one:</strong> their site mentions no per-person studio or sitting fee, but doesn't say there isn't one. Ask that first.</p>
+          <p><strong>And check they're open.</strong> Their site content is roughly a year stale: the events page says "no events at the moment" and the newest listed dates are from 2025. No damage or closure was reported, but nothing confirms current operation either.</p>
+          <div class="meta"><span class="tag mod">$10 up, fee unknown</span><span class="tag ash">Asheville</span><span class="tag indoor">Indoor</span></div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <section class="section" id="make-no">
+      <p class="kicker">Save the trip and the disappointment</p>
+      <h2><span class="ic">🚫</span> Well reviewed, and too old for her</h2>
+      <p class="lede">Every one of these comes up in a search for kids' crafts around here, and every one would turn a five-year-old away. Several are worth remembering for two or three years' time.</p>
+      <div class="grid cols-2">
+        <div class="card">
+          <h4>The age-gated ones</h4>
+          <p class="where">📍 Worth bookmarking for later</p>
+          <p><strong>Haywood County Arts Council Kid's Art Club</strong> is the cheapest thing in the whole region at <strong>$5 a session</strong>, materials included, first and third Thursdays 5:30–7:00pm at Folkmoot, 112 Virginia Ave, Waynesville, (828) 452-0593. <strong>Ages 8 and up.</strong> Dates run through December. Remember this one.</p>
+          <p><strong>Continuum Ceramic Studio</strong>, Hendersonville: ages 7+, $75 for two days.<br>
+          <strong>Claying Around Kids Clay Club</strong>: ages 8–14, $40.<br>
+          <strong>Black Mountain Center for the Arts clay</strong>: <strong>16 and over</strong>, $235 for six weeks.<br>
+          <strong>ArtFolk WNC Craft Club</strong>, Weaverville: ages 12+, $10 plus donations.<br>
+          <strong>Transylvania Community Arts Council</strong>, Brevard: youth programming starts at 6, workshops run $100–$125 and were sold out.</p>
+          <div class="meta"><span class="tag ash">Asheville side</span></div>
+        </div>
+        <div class="card">
+          <h4>The clay studios, and why none of them work yet</h4>
+          <p class="where">📍 Asheville, and the age floors that rule her out</p>
+          <p><strong>Every dedicated clay studio in the region sets its minimum at 6, 8, 13, 16 or 18.</strong> There is no real-clay session anywhere near Asheville that a five-year-old can join for under $25.</p>
+          <p><strong>Odyssey ClayWorks</strong>, 236 Clingman Ave Ext, (828) 285-0210: youngest camp is ages 6–8 at $285 a week. They do run a scholarship fund based on financial need, deadline ten days before a session, so worth an email in a year or two.<br>
+          <strong>The Village Potters</strong>: adults only, $435 up.<br>
+          <strong>AVL clay</strong>: rising 1st grade minimum, $225 a week.<br>
+          <strong>Plays In Mud</strong>: $250 up, no children's sessions.<br>
+          <strong>Clayspace Co-op</strong> is a 12-member gallery co-op and teaches nothing at all.</p>
+          <p><strong>Fired Up!</strong> at 26 Wall Street, (828) 253-8181, is the exception worth a call: paint-your-own with <strong>no studio fee at all</strong>, all-inclusive pricing written on the bottom of each piece, no stated minimum age. They don't publish prices, so ring and ask what the cheapest small piece costs. Note their wheel lesson is $60 a head, not the $30 shown on the calendar, which is only the deposit.</p>
+          <div class="meta"><span class="tag ash">Asheville</span></div>
+        </div>
+        <div class="card">
+          <h4>What Helene took, in clay terms</h4>
+          <p class="where">📍 So you don't search for them</p>
+          <p><strong>Highwater Clays in Asheville is permanently closed</strong>, and says so itself: a direct result of Helene, with rebuilding and recovery "unattainable." Only their Florida store survives. Odyssey ClayWorks began as Highwater's education arm but is a separate operation and is still running.</p>
+          <p><strong>The Village Potters has relocated</strong> out of the River Arts District, from 191 Lyman St to <strong>44 Westgate Parkway</strong>. Open daily, though their own notice says longer-term tenancy is uncertain after UNC bought the site.</p>
+          <p><strong>Claymates in Dillsboro has vanished from the public record:</strong> no working website, a dead Facebook page, and absent from the county tourism listing. Its number, (828) 631-3133, is worth one call before writing it off, because it would be the only paint-your-own studio in the county.</p>
+          <div class="meta"><span class="tag ash">Asheville</span><span class="tag high">Highlands</span></div>
+        </div>
+        <div class="card">
+          <h4>Two shops that no longer help</h4>
+          <p class="where">📍 Before you plan a craft-store trip</p>
+          <p><strong>JOANN is gone.</strong> Not just locally, entirely: the company closed all of its roughly 800 stores after failing to find a buyer, and joann.com now redirects to Michaels. Any listing showing a JOANN near Asheville is dead.</p>
+          <p><strong>Hobby Lobby</strong> has stores at 419 Airport Rd, Arden and 49 Northridge Commons Pkwy, Weaverville, but <strong>runs no kids' craft events</strong> that its own site advertises, and both are <strong>closed every Sunday</strong>.</p>
+          <p class="small">Michaels is the only one of the three craft chains running free children's events, and the age question above applies.</p>
+          <div class="meta"><span class="tag ash">Asheville side</span></div>
+        </div>
+        <div class="card">
+          <h4>Where there is simply nothing</h4>
+          <p class="where">📍 Searched, and empty</p>
+          <p>So you don't waste an evening searching: <strong>there is no paint-your-own pottery studio anywhere in Highlands, Cashiers, Sapphire, Franklin, Sylva, Dillsboro or Scaly Mountain.</strong> Not one, on either county's tourism listing or any business's own site. On the Asheville side, <strong>Arden, Fletcher, Swannanoa, Black Mountain and Weaverville have none either.</strong></p>
+          <p>Nor is there a single drop-in <strong>candle-pouring, soap-making, bath-bomb or jewellery studio</strong> in Waynesville, Brevard, Hendersonville or Black Mountain. Every search result for those is either a national supply retailer or a business in another state.</p>
+          <p class="small">Watch for out-of-state results generally: Polka Dot Pots and Pink Pig are in Tennessee, Cinderamics is in South Carolina, and there is a completely unrelated "Claymates" in British Columbia.</p>
+          <div class="meta"><span class="tag ash">Asheville side</span></div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <section class="section" id="make-home">
+      <p class="kicker">Nothing to book, nothing to spend</p>
+      <h2><span class="ic">🏠</span> Free materials and craft at the kitchen table</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <h4>Enter the Mountain State Fair, free, by August 28</h4>
+          <p class="where">📍 ncmsf.fairwire.com · fair runs September 11–20, Fletcher</p>
+          <p><strong>The best craft opportunity on this tab, and it costs nothing.</strong> Entering a youth exhibit is free for NC residents and <strong>needs no 4-H membership</strong>. There are <strong>non-competitive categories for children aged 5 and under</strong>: seed art, jewellery, crafts and painted rocks. From age 6 there are eighteen categories including Building Blocks and Penmanship.</p>
+          <p>In other words, something she makes at the kitchen table this month can be exhibited at a real fair in September, for free.</p>
+          <p><strong>Deadline is Friday 28 August, 11:55pm, online only.</strong> Register her in her own name. Help with entering: Jordan English, (828) 255-5522.</p>
+          <div class="meta"><span class="tag free">Free to enter</span><span class="tag date">Closes Aug 28</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span></div>
+        </div>
+        <div class="card">
+          <h4>Free supplies, and the free pumpkin kit</h4>
+          <p class="where">📍 Buncombe Extension (828) 255-5522 · Habitat ReStore (828) 254-6706</p>
+          <p><strong>The Tri-County Pumpkin Project</strong> is free and comes with a <strong>free supply kit</strong> (seeds, soil, fertiliser and a trowel) for ages 5 to 18. Register in April, collect the kit late April, harvest due end of September. There's also a <strong>free Holiday Crafting Workshop</strong> in December for enrolled 4-H members.</p>
+          <p class="small">Both 4-H items need a free 4-H enrolment first. Details on the <a href="#help">Money &amp; Help</a> tab.</p>
+          <div class="meta"><span class="tag free">Free</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span></div>
+        </div>
+        <div class="card">
+          <h4>Where to get materials for almost nothing</h4>
+          <p class="where">📍 Both sides of the mountain</p>
+          <p><strong>ReMix It</strong>, 202 Haywood Rd, West Asheville, is the region's creative reuse store, opened April 2026. Wed–Sat 9:00–4:00. Fabric and yarn <strong>by weight</strong>, fill-a-bag pricing for beads and paper, an unfinished-project bucket, and <strong>a small free corner including magazines for collage</strong>. Their Open Studio has a minimum age of 7, but shopping together is fine.</p>
+          <p><strong>On the plateau, the free option is the Highlands Emergency Council</strong>, 71 Poplar St, (828) 526-4357, Mon/Wed/Fri 8:00–2:00 and Sat 8:00–1:00. They give out clothing, linens and household goods including dishware to low-income and single-parent households, which makes it the cheapest fabric and jar source up there.</p>
+          <p><strong>A correction worth having:</strong> there is <strong>no Habitat ReStore in Franklin or Sylva any more</strong>. Both affiliates became <strong>The Fuller Center for Housing</strong>: 56 W Palmer St, Franklin, (828) 524-5273, and 1315 W Main St, Sylva, (828) 586-1800, both Mon–Sat 10:00–4:00. Any "Habitat ReStore Franklin" listing is stale branding.</p>
+          <p class="small">Best thrift for craft oddments on the plateau: <strong>3H Thrift, 179 Highlands Rd, Franklin, (828) 634-0080</strong>, Mon–Sat 11:00–5:00, for jars, glassware, buttons and ribbon. Mountain Findings in Highlands takes no clothing, so no fabric there, and two sources disagree on its hours.</p>
+          <div class="meta"><span class="tag free">Free–cheap</span><span class="tag ash">Asheville</span><span class="tag high">Highlands</span><span class="tag indoor">Indoor</span></div>
+        </div>
+        <div class="card">
+          <h4>Gathering from the woods, and the rules that differ</h4>
+          <p class="where">📍 Read this before a nature-craft walk, because the rules are not the same everywhere</p>
+          <p><strong>Great Smoky Mountains National Park: collecting is flatly prohibited.</strong> Their wording is that picking plants or removing any object from the park is not allowed. No exception for pinecones, stones, leaves or acorns.</p>
+          <p><strong>Blue Ridge Parkway: edible things only.</strong> Up to a gallon a day of berries and cherries, and up to a bushel a day of <strong>black walnuts, hickory nuts and hazelnuts</strong>, plus apples and persimmons. Rocks, pinecones and leaves are not on the permitted list, so leave them. No climbing trees to gather.</p>
+          <p><strong>Pisgah and Nantahala National Forests: the friendliest ground.</strong> Rocks and minerals for personal hobby use, <strong>no permit, up to 10 pounds, surface collection only, no digging</strong>, and not in designated wilderness. The rule doesn't mention pinecones or leaves either way.</p>
+          <p><strong>The safe default:</strong> gather freely in your own yard and on verges, take nothing at all in the Smokies, take only nuts and fruit on the Parkway, and pick up surface stones in the national forest. Black walnut and hickory printing in October and river-stone painting from the Davidson River corridor are both legal and cost nothing.</p>
+          <div class="meta"><span class="tag free">Free</span><span class="tag ash">Asheville</span><span class="tag high">Highlands</span><span class="tag kid">Hunter</span><span class="tag dog">Dog OK</span></div>
+        </div>
+      </div>
+      <div class="grid cols-2" style="margin-top:18px">
+        <div class="card">
+          <h4>The Gingerbread competition has a category for exactly her age</h4>
+          <p class="where">📍 Omni Grove Park Inn, 290 Macon Ave, Asheville · hotline (800) 413-5778</p>
+          <p>The National Gingerbread House Competition runs a <strong>Child category for ages 5 to 8</strong>, so she is precisely eligible. <strong>Entry form deadline Monday 9 November; child registration Saturday 14 November, 1:00–5:00pm.</strong> The public display then runs 17 November to 3 January.</p>
+          <p><strong>Child prizes in 2025 ran to $500 for first place</strong>, plus six $150 awards including Best Use of Sprinkles and Best Use of Colour, all winnable by a small child.</p>
+          <p><strong>Two catches worth knowing.</strong> A Child entry must be built solely by the child, so you can't help; a mother-and-daughter build would have to enter as Adult, because teams enter in the oldest member's category. And <strong>viewing is free but parking isn't</strong>, at roughly $30 in 2025, with non-guests admitted after 6pm Sundays or any time Monday to Thursday. <strong>Competitors got complimentary parking validation</strong>, which is the cheap way in.</p>
+          <p class="small">Rules: at least 75% gingerbread, everything above the base edible, max 24 inches each way. The entry fee isn't published anywhere; ring the hotline and ask.</p>
+          <div class="meta"><span class="tag free">Free to view</span><span class="tag date">Enter by Nov 9</span><span class="tag ash">Asheville</span><span class="tag kid">Ages 5–8</span></div>
+        </div>
+        <div class="card">
+          <h4>Two free craft days and one cheap fair</h4>
+          <p class="where">📍 Folk Art Center and Harrah's Cherokee Center</p>
+          <p><strong>The Folk Art Center's free education days for 2026:</strong> Wood Day on <strong>Saturday 8 August</strong>, Heritage Weekend on <strong>19–20 September</strong>, and Holiday Sale Markets on <strong>5 and 12 December</strong>. Free admission, on top of the daily craft demonstrations.</p>
+          <p><strong>The Craft Fair of the Southern Highlands</strong> is at Harrah's Cherokee Center, 87 Haywood St, <strong>15–18 October, 10:00–5:00 daily</strong>. <strong>$12 for an adult and free for children under 12</strong>, tickets at the door. The Guild says educators share their work "through demonstrations and hands-on projects," so a $12 note covers the pair of you for a day of watching makers.</p>
+          <p class="small">Whether a child gets to try the craft rather than watch isn't stated in either case. Ring (828) 298-7928 if having a go is the point of the trip.</p>
+          <div class="meta"><span class="tag free">Free days</span><span class="tag cheap">$12 for two</span><span class="tag ash">Asheville</span><span class="tag gran">Grandma-friendly</span><span class="tag kid">Under 12 free</span></div>
+        </div>
+      </div>
+
+      <div class="callout tip"><strong>The pattern worth noticing.</strong> Almost everything structured and cheap in this region starts at age six or eight. Until she gets there, the free library craft sessions and Brevard Clay's no-minimum-age walk-in are doing most of the work, and the fair entry costs nothing at all. In two years the $5 Haywood Arts club and the Michaels sessions open up.</div>
+    </section>
+    <p class="backtop"><a href="#home">↑ All the tabs</a></p>
+  </div>
+</section>
 <section class="guidesec" id="lau" data-guide hidden>
   <div class="wrap">
     <div class="guidehead">
       <p class="kicker">The tab that isn't about Hunter</p>
       <h2 class="guidetitle" style="font-family:var(--serif);color:var(--navy)">For Laura</h2>
-      <p class="homeintro">Built on the assumption that there is very little money, very little childcare, and very little time. Almost everything here is free, under $20, or has a published financial-assistance route that is easier than you'd expect. Where a thing can be done with Hunter along, it says so.</p>
+      <p class="homeintro">Built on the assumption that there is very little money, very little childcare, and very little time. Everything here is free, under $20, or has a published financial-assistance route that is easier than you'd expect. Where a thing can be done with Hunter along, it says so.</p>
     </div>
 
     <div class="onething">
@@ -1922,14 +2252,14 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <p>A nonprofit studio where every class is a suggested donation of $10 to $20, and classes are free for people who truly can't pay. You put what you have in the box at the door. No membership, no sign-up conversation. Gentle, yin, restorative, yoga nidra and meditation are all on the schedule.</p>
           <p><strong>The kid-in-tow trick:</strong> youth yoga runs Saturdays 9:00–10:15am and Sundays 10:30–11:45am for ages 4–10, with an adult class at the same hour. That is the one slot where you actually get to practice.</p>
           <p class="small">Register in the MINDBODY app; full classes don't show a register button on the website. Big gravel lot up the hill behind the building.</p>
-          <div class="meta"><span class="tag free">Free if you need it</span><span class="tag ash">Asheville</span><span class="tag indoor">Indoor</span></div>
+          <div class="meta"><span class="tag slide">Pay what you can</span><span class="tag free">Free if you need it</span><span class="tag ash">Asheville</span><span class="tag indoor">Indoor</span></div>
         </div>
         <div class="card">
           <h4>West Asheville Yoga's supported rate</h4>
           <p class="where">📍 602 Haywood Rd, Asheville · (828) 350-1167</p>
           <p>The most honest sliding scale in town, because it is published and needs no proof. Classes are $22 standard, or $18 and $14 using the codes <strong>SUPPORTEDRATE</strong> and <strong>SUPPORTEDRATE+</strong>, which the studio offers to anyone with unstable income. Nobody asks you to explain.</p>
           <p><strong>The best single value:</strong> new students get 7 days unlimited for $20. If you want one week of properly looking after yourself, that's the week.</p>
-          <div class="meta"><span class="tag cheap">$14–$22</span><span class="tag ash">Asheville</span><span class="tag indoor">Indoor</span></div>
+          <div class="meta"><span class="tag slide">Supported rate</span><span class="tag cheap">$14–$22</span><span class="tag ash">Asheville</span><span class="tag indoor">Indoor</span></div>
         </div>
         <div class="card">
           <h4>Asheville Yoga Center community classes</h4>
@@ -1956,7 +2286,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <p class="where">📍 Asheville and Cashiers</p>
           <p><strong>Asheville Parks &amp; Rec fitness centers</strong> at Stephens-Lee (828-250-2058) and Linwood Crump Shiloh (828-274-7739) run about $50/year for a city resident, $75/year for a family, and free at 60+. Lowest friction, no paperwork. <strong>The YMCA of WNC</strong> sets a real income-based rate: apply online with household size and income documents rather than walking in and asking the list price. <strong>Cashiers-Glenville Rec Center</strong> sells a walking membership at about $20 for six months for the indoor track, which is the cheapest winter movement on the plateau.</p>
           <p class="small">The YWCA also runs a sliding scale, but their indoor pool is listed as temporarily closed. Call before going there to swim.</p>
-          <div class="meta"><span class="tag cheap">$20–$75/yr</span><span class="tag ash">Asheville</span><span class="tag high">Highlands</span><span class="tag indoor">Indoor</span></div>
+          <div class="meta"><span class="tag slide">Income-based</span><span class="tag cheap">$20–$75/yr</span><span class="tag ash">Asheville</span><span class="tag high">Highlands</span><span class="tag indoor">Indoor</span></div>
         </div>
         <div class="card">
           <h4>Fleet Feet's free group runs</h4>
@@ -2038,14 +2368,14 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <p class="where">📍 35 Arlington St, Asheville · (828) 259-3369</p>
           <p>A nonprofit counseling center built specifically for uninsured and underinsured adults in Western NC. The fee is set on a sliding scale against household income, agreed at your first session, and nobody is turned away for inability to pay. They don't bill insurance, Medicare or Medicaid.</p>
           <p><strong>Practical detail:</strong> no walk-ins. Call the main line for a phone screening. Current wait is around two to four weeks, and the work is short-term, usually three to six months.</p>
-          <div class="meta"><span class="tag cheap">Sliding scale</span><span class="tag ash">Asheville</span></div>
+          <div class="meta"><span class="tag slide">Sliding scale</span><span class="tag cheap">Sliding scale</span><span class="tag ash">Asheville</span></div>
         </div>
         <div class="card">
           <h4>Open Path Collective, when two to four weeks is too long</h4>
           <p class="where">📍 Headquartered in Asheville, therapists statewide · openpathcollective.org</p>
           <p>The fastest route to a real therapist at a fixed low price: a one-time lifetime membership around $65, then sessions at roughly $30 to $70, paid straight to the therapist with no recurring fee. Many members offer telehealth, which is the part that matters when there is no childcare and no gas money.</p>
           <p class="small">Also worth a call: Resilient Mind Counseling in downtown Asheville (828-515-1246) runs intern-led sessions at a much lower rate. Ask specifically for the intern rate and whether they take Medicaid.</p>
-          <div class="meta"><span class="tag cheap">$30–$70</span><span class="tag ash">Asheville</span></div>
+          <div class="meta"><span class="tag slide">Low fixed fee</span><span class="tag cheap">$30–$70</span><span class="tag ash">Asheville</span></div>
         </div>
         <div class="card">
           <h4>NAMI Western Carolina support groups</h4>
@@ -2075,7 +2405,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <p class="where">📍 323 Franklin Rd, Highlands · (828) 526-4949 · 5 min from town</p>
           <p>Gallery admission is always free, Tuesday to Saturday 10:00–5:00, on a six-acre campus you enter over a covered bridge. That alone is a legitimate free hour, and it's flat enough for Anne. Most adult workshops run $400 to $695 and are out of reach, but the two-hour classes are $75.</p>
           <p><strong>The part nobody mentions:</strong> The Bascom awards full and partial scholarships to anyone demonstrating financial need, up to $650 per person per year, with no debt and no work-exchange requirement. Applications are rolling, but must be in at least two weeks before the class starts.</p>
-          <div class="meta"><span class="tag free">Galleries free</span><span class="tag high">Highlands</span><span class="tag gran">Grandma too</span><span class="tag indoor">Indoor</span></div>
+          <div class="meta"><span class="tag slide">Scholarships</span><span class="tag free">Galleries free</span><span class="tag high">Highlands</span><span class="tag gran">Grandma too</span><span class="tag indoor">Indoor</span></div>
         </div>
         <div class="card">
           <h4>Red House Studios art groups</h4>
@@ -2083,6 +2413,13 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <p>The cheapest structured creative time in the region, run by the Swannanoa Valley Fine Arts League. "Let Loose Tuesdays" is 1:30–4:30pm for $5 a session and your first one is free; bring whatever you're working on. A Pastel Affair is the first Thursday 10:00–2:00, $5. Water Works is the third Saturday 2:00–4:00, $5. The Plein Air Group meets the 2nd and 4th Tuesday 9:00–noon and is free.</p>
           <p class="small">Portrait and figure sessions run Tuesdays and Wednesdays 10:00–1:00 with a $15 cash model fee, by reservation. Call for the street number.</p>
           <div class="meta"><span class="tag cheap">$5</span><span class="tag ash">Asheville</span><span class="tag indoor">Indoor</span></div>
+        </div>
+        <div class="card">
+          <h4>The Asheville Tool Library, pay what you can</h4>
+          <p class="where">📍 16 Smith Mill Rd, Asheville · (828) 808-2122 · Mon &amp; Wed 5:00–8:00pm, Sat &amp; Sun 10:00–4:00</p>
+          <p>Over 3,700 tools to borrow, on a <strong>sliding scale of $50 to $350 a year: "give what you can afford."</strong> There's a discounted membership for anyone who can't manage $50, and <strong>no income verification at all</strong>. Go in person and ask.</p>
+          <p>Not a children's activity, but it's the thing that makes fixing and building at home possible on no budget, and the no-paperwork part matters.</p>
+          <div class="meta"><span class="tag slide">$50–$350, pay what you can</span><span class="tag ash">Asheville</span></div>
         </div>
         <div class="card">
           <h4>Free book clubs, no commitment</h4>
@@ -2111,7 +2448,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <p class="where">📍 The People's Acupuncture, 55 Grove St (828-254-4098) · Carolina College of Hair Design, 1302 Patton Ave (828-367-7858)</p>
           <p><strong>The People's Acupuncture</strong> is community-style: recliners in a shared quiet room, needles in for about 45 minutes, $30 to $60 sliding scale, $45 to $90 for a first visit, $15 for ear only. Wheelchair accessible, free parking, Spanish spoken, book online or by text.</p>
           <p><strong>The hair school salon</strong> does cuts and colour by students under licensed instructors, Tuesday to Friday 9:00–3:30, walk-ins first-come first-served. They don't publish prices, so call first.</p>
-          <div class="meta"><span class="tag cheap">$15–$60</span><span class="tag ash">Asheville</span><span class="tag indoor">Indoor</span></div>
+          <div class="meta"><span class="tag slide">Sliding scale</span><span class="tag cheap">$15–$60</span><span class="tag ash">Asheville</span><span class="tag indoor">Indoor</span></div>
         </div>
         <div class="card">
           <h4>The thrift circuit</h4>
@@ -2174,9 +2511,9 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
 <section class="guidesec" id="gran" data-guide hidden>
   <div class="wrap">
     <div class="guidehead">
-      <p class="kicker">Three generations, no hiking</p>
-      <h2 class="guidetitle" style="font-family:var(--serif);color:var(--navy)">With Grandma</h2>
-      <p class="homeintro">Everything here is drive-up, paved, sit-down or in the water. Every entry says honestly how far it is from the car, what the surface is, whether there are steps, and whether there is a bathroom, because those are the four facts that decide whether an outing works or ends early. Where something is commonly recommended but wouldn't actually work, it's listed anyway with the reason, so it can be ruled out on purpose instead of discovered the hard way.</p>
+      <p class="kicker">All three of you, out together</p>
+      <h2 class="guidetitle" style="font-family:var(--serif);color:var(--navy)">Time with Grandma</h2>
+      <p class="homeintro">Grandma-friendly outings: drive-up, paved, sit-down or in the water. Every entry says honestly how far it is from the car, what the surface is, whether there are steps, and whether there is a bathroom, because those are the four facts that decide whether an outing works or ends early. Where something is commonly recommended but wouldn't actually suit her, it's listed anyway with the reason, so it can be ruled out on purpose instead of discovered the hard way.</p>
     </div>
 
     <div class="onething">
@@ -2327,7 +2664,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
         <div class="card">
           <h4>The Great Smoky Mountains Railroad</h4>
           <p class="where">📍 45 Mitchell St, Bryson City · (800) 872-4681 · 1½ hr from Highlands</p>
-          <p>The best outing on this tab to ask Grandpa to pay for, because the entire thing is sitting down. The railroad's own accessibility provisions are unusually concrete: <strong>an open-air gondola car fitted with a hydraulic lift</strong> for wheelchair boarding, one car with a wheelchair-accessible restroom, and <strong>golf cart assistance from the parking area</strong> for anyone who can't walk or stand for long.</p>
+          <p>The best outing on this tab if there's money for one, because the entire thing is sitting down. The railroad's own accessibility provisions are unusually concrete: <strong>an open-air gondola car fitted with a hydraulic lift</strong> for wheelchair boarding, one car with a wheelchair-accessible restroom, and <strong>golf cart assistance from the parking area</strong> for anyone who can't walk or stand for long.</p>
           <p><strong>You must call reservations in advance to arrange all of it</strong>, and tell the ticket office when you arrive. Ask which excursion has the better layover: the lift may not operate mid-trip if the layover ground isn't accessible. The Tuckasegee run is 4 hours with a 1½-hour layover in Dillsboro, a flat little shop-lined village. The Nantahala Gorge run is 4½ hours with an hour at the Outdoor Center.</p>
           <p class="small">Nantahala Gorge fares start around $63.72, steam from $74.52. Child tickets are ages 2–12; 13 and up pay adult. Only certified service dogs aboard, so Monty stays home.</p>
           <div class="access"><strong>Access:</strong> hydraulic lift, accessible restroom car, golf cart from the lot, all by advance arrangement only. Paid all-day lot with limited accessible spaces.</div>
@@ -2378,7 +2715,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
         <div class="card">
           <h4>The NC Arboretum, and its free wheelchairs</h4>
           <p class="where">📍 20 Frederick Law Olmsted Way, Asheville · (828) 665-2492 · 15 min from downtown</p>
-          <p>The best paved-garden day in the region, and a natural "Dad treats us" outing because of the parking fee. The fact that makes it work: <strong>free wheelchair loans at the Baker Exhibit Center, 9:00am–5:00pm daily</strong>. That single provision makes a long visit possible. The Education Center, Baker Exhibit Center and main garden areas are all wheelchair-accessible, with over 700 additional feet of paved path recently added in the Plants of Promise Garden. Ask for the published accessibility map at the gate.</p>
+          <p>The best paved-garden day in the region, though the parking fee makes it a treat rather than a routine. The fact that makes it work: <strong>free wheelchair loans at the Baker Exhibit Center, 9:00am–5:00pm daily</strong>. That single provision makes a long visit possible. The Education Center, Baker Exhibit Center and main garden areas are all wheelchair-accessible, with over 700 additional feet of paved path recently added in the Plants of Promise Garden. Ask for the published accessibility map at the gate.</p>
           <p><strong>The move:</strong> stick to the cultivated gardens and the Bonsai Exhibition Garden, which is a genuine hit with small children and needs almost no walking. Construction has been affecting the Wesley Branch and Lower Willow Pond trails, and those are natural-surface anyway.</p>
           <p class="small">Admission is free; parking is reportedly $25 per vehicle as of March 2026, with $10 off on the first Tuesday of the month. <strong>Free with the Buncombe library ZOOM Pass.</strong> Verify at the gate.</p>
           <div class="access"><strong>Access:</strong> free loaner wheelchairs, paved paths, accessible buildings, published accessibility map. Grounds open 8:00am–9:00pm in spring and summer, entrance gate closes at 8:00pm.</div>
@@ -2431,27 +2768,6 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <div class="meta"><span class="tag free">Free</span><span class="tag ash">Asheville side</span></div>
         </div>
       </div>
-      <h3>Somewhere that's hers, not an outing she's brought along on</h3>
-      <div class="grid cols-2">
-        <div class="card">
-          <h4>The Cashiers senior centre, 20 minutes away</h4>
-          <p class="where">📍 Jackson County Department on Aging · main office (828) 586-5494 · centres in Cashiers and Sylva</p>
-          <p>Everything else on this tab is somewhere Anne goes with you. This is somewhere she goes on her own, and <strong>the Cashiers centre is about twenty minutes from Highlands</strong>, closer than most of what's suggested for her.</p>
-          <p>Programmes include congregate meals and Meals on Wheels, an adult day programme, SHIIP Medicare counselling, the Smoky Mountain Senior Games, organised day trips, and classes that have recently included diamond art and knitting. There's a MyActiveCenter portal for virtual classes too.</p>
-          <p><strong>Two things to ask on the phone:</strong> the Cashiers centre's address, hours, minimum age and meal cost, none of which are published. And note <strong>Highlands itself is in Macon County</strong>, not Jackson, so ask Macon County what they run as well. Macon's website couldn't be read at all, so her own county's provision is a genuine unknown.</p>
-          <div class="access"><strong>Access:</strong> not published. Call the front desk on (828) 586-5494 and ask.</div>
-          <div class="meta"><span class="tag free">Likely free or donation</span><span class="tag high">Highlands</span><span class="tag gran">Grandma</span></div>
-        </div>
-        <div class="card">
-          <h4>Council on Aging of Buncombe, and Call a Ride</h4>
-          <p class="where">📍 46 Sheffield Circle, Asheville · (828) 277-8288 · Mon–Fri 9:00–4:30 · free</p>
-          <p>The Asheville-side equivalent, and worth knowing if Anne ever visits. Free services include homebound food delivery and dining programmes, SHIIP Medicare counselling by appointment, benefits enrolment help, caregiver support and home repair assistance.</p>
-          <p><strong>The one to remember is Call a Ride</strong>, their free transportation programme, which matters on any Asheville trip where she can't drive or walk far. Eligibility rules and any fare aren't published, so call. They also publish an Aging Services Directory covering the whole county. Spanish-language resources available.</p>
-          <div class="access"><strong>Access:</strong> most of this is arranged by phone rather than visited.</div>
-          <div class="meta"><span class="tag free">Free</span><span class="tag ash">Asheville</span><span class="tag gran">Grandma</span></div>
-        </div>
-      </div>
-
       <div class="callout warn"><strong>The four questions to ask on the phone.</strong> Anywhere not listed above, these settle it in one call: how far is it from the closest parking to the thing itself, what is the surface, how many steps and are there handrails, and is there a bathroom she can use. Anything that can't answer all four is a no.</div>
     </section>
     <p class="backtop"><a href="#home">↑ All the tabs</a></p>
@@ -2468,7 +2784,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
     <div class="onething">
       <p class="otk">If he offers once this year, ask for this</p>
       <h3>The Polar Express out of Bryson City, booked by early September</h3>
-      <p>A 75-minute round trip in pyjamas, cocoa and a cookie, the story read aloud, and Santa handing every child a silver sleigh bell. <strong>Off-peak coach is $50.85 adult and $33.52 for a child 2–12, and infants under two ride free</strong> (one lap child per adult ticket), which is the one real budget lever. The season runs from early November into the new year, and the 2025 season <strong>sold out before Halloween</strong>, with the weekend matinees going first. It is 1 hour 15 from both Asheville and Highlands, so it works from either house, and the whole thing is sitting down, which means Anne can come. <strong>gsmr.com/the-polar-express · (800) 872-4681</strong></p>
+      <p>A 75-minute round trip in pyjamas, cocoa and a cookie, the story read aloud, and Santa handing every child a silver sleigh bell. <strong>Off-peak coach is $50.85 adult and $33.52 for a child 2–12, and infants under two ride free</strong> (one lap child per adult ticket), which is the one real budget lever. The season runs from early November into the new year, and the 2025 season <strong>sold out before Halloween</strong>, with the weekend matinees going first. It is 1 hour 15 from both Asheville and Highlands, so it works from either house, and the whole thing is sitting down, which is easy on a small child at the end of a long day. <strong>gsmr.com/the-polar-express · (800) 872-4681</strong></p>
     </div>
 
     <nav class="toc">
@@ -2487,17 +2803,17 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
         <div class="card">
           <h4>A WNC Nature Center membership, not a ticket</h4>
           <p class="where">📍 75 Gashes Creek Rd, Asheville · (828) 259-8080 · 15 min from downtown</p>
-          <p>The smartest thing on this whole tab, and the least glamorous. Gate admission runs about $16.95 adult and $12.95 for a child 3 to 12, so two or three visits pay for a family membership outright, and this is a place a small child will want to go back to over and over: black bears, red wolves, otters, cougars and a barnyard, all on paved and boardwalk loops. Anne can do the whole thing.</p>
+          <p>The smartest thing on this whole tab, and the least glamorous. Gate admission runs about $16.95 adult and $12.95 for a child 3 to 12, so two or three visits pay for a family membership outright, and this is a place a small child will want to go back to over and over: black bears, red wolves, otters, cougars and a barnyard, all on paved and boardwalk loops.</p>
           <p><strong>Ask him for the membership rather than a day.</strong> A day is an afternoon. A membership is a year of somewhere to go on a bad Saturday.</p>
           <p class="small">City of Asheville residents pay less at the gate (about $11.95 / $9.95). Under 2 free. Membership prices weren't confirmable online, so call.</p>
-          <div class="meta"><span class="tag mod">Membership</span><span class="tag ash">Asheville</span><span class="tag gran">Grandma too</span><span class="tag kid">Hunter</span></div>
+          <div class="meta"><span class="tag mod">Membership</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span></div>
         </div>
         <div class="card">
           <h4>Chimney Rock, reopened and running</h4>
           <p class="where">📍 174 Chimney Rock Park Rd · (828) 625-9611 · 50–60 min from Asheville</p>
           <p><strong>Before he pays: Chimney Rock is on the Buncombe library's free ZOOM Pass.</strong> So is the Cradle of Forestry. If anyone in the family has a Buncombe card, this outing is free four times a month, and that is worth knowing before handing over $25 at the gate.</p>
           <p>Otherwise, the post-Helene comeback story and the best dollar-for-awe outing on the list. <strong>$17 adult, $8 youth 5–15, free 4 and under</strong>, with a +$15 / +$6 upgrade to an annual pass at the gate. Open daily 8:30am–5:30pm with hiking until 7pm. The elevator is operational, and the Skyline Trail, Hickory Nut Falls and the Great Woodland Adventure kids' trail are all listed as available.</p>
-          <p><strong>What makes it fail:</strong> turning up without a booking. <strong>Timed-entry reservations are required, so book before you drive.</strong> Even with the elevator, reaching the Chimney itself still involves stair flights, so if Anne is coming, ring ahead and ask exactly what an elevator-only visit looks like.</p>
+          <p><strong>What makes it fail:</strong> turning up without a booking. <strong>Timed-entry reservations are required, so book before you drive.</strong> Even with the elevator, reaching the Chimney itself still involves stair flights, so ring ahead if anyone in the party can't do stairs.</p>
           <p><strong>Still closed inside the park:</strong> the Weed Patch Mountain, Tunnel and Riverwalk trails, the Buffalo Creek Park car park, and the Eagle Rock access, which is closed indefinitely. The free Rumbling Bald access near Lake Lure is open for day use. Chimney Rock Village's shops and restaurants are open but the village is still mid-recovery, so expect construction rather than a finished postcard.</p>
           <p class="small">The park confirms both US-64 from Hendersonville and NC-9 from Lake Lure are open. Check NCDOT for the US-74A Bat Cave corridor before assuming the shortest route works.</p>
           <div class="meta"><span class="tag mod">$17 / $8</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span></div>
@@ -2507,7 +2823,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <p class="where">📍 1 Lodge St, Asheville · (800) 411-3812 · 10 min from downtown</p>
           <p>The lever that makes this affordable: <strong>ages 16 and under are free through Labor Day 2026</strong>, so Hunter costs nothing and he's only buying adult tickets. House &amp; Grounds starts around $80 online, which saves $10 against the gate; Grounds only starts around $50. <strong>Guests 65+ get $18 off adult daytime House &amp; Grounds on Tuesday and Wednesday visits</strong>, which is worth building the day around if he qualifies.</p>
           <p><strong>What makes it fail:</strong> the free-child window closes at Labor Day. After that this becomes a very expensive day for what a five-year-old actually gets out of a house tour.</p>
-          <div class="meta"><span class="tag mod">From ~$80 adult</span><span class="tag ash">Asheville</span><span class="tag gran">Grandma too</span><span class="tag kid">Free under 17</span></div>
+          <div class="meta"><span class="tag mod">From ~$80 adult</span><span class="tag ash">Asheville</span><span class="tag kid">Free under 17</span></div>
         </div>
         <div class="card">
           <h4>Sliding Rock, for $6</h4>
@@ -2534,7 +2850,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <p><strong>Book the open-air gondola car.</strong> First Class is wasted on a five-year-old; the open car is the thing she'll remember.</p>
           <p><strong>What makes it fail:</strong> four and a half hours is a long time for a small child, and in summer the shorter Tuckasegee option isn't running.</p>
           <p class="small">Child fares are ages 2–12; infants 0–23 months ride free; 13 and up pay adult. Cheapest kid option all year is Day Out With Thomas, from $35.95, which runs on a handful of dates each summer. Only certified service dogs aboard.</p>
-          <div class="meta"><span class="tag mod">From ~$64</span><span class="tag ash">Asheville</span><span class="tag high">Highlands</span><span class="tag gran">Grandma too</span><span class="tag kid">Hunter</span></div>
+          <div class="meta"><span class="tag mod">From ~$64</span><span class="tag ash">Asheville</span><span class="tag high">Highlands</span><span class="tag kid">Hunter</span></div>
         </div>
         <div class="card">
           <h4>Tweetsie Railroad</h4>
@@ -2586,8 +2902,8 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
         <div class="card">
           <h4>Blue Heron scenic float, minimum age 4</h4>
           <p class="where">📍 35 Little Pine Rd, Marshall · (828) 450-4663 · 35 min from Asheville</p>
-          <p><strong>The one river trip a kindergartner can legally do.</strong> A calm guided float on the French Broad above the whitewater section, minimum age 4, one to two hours on the water, $59 a person ($56 each for ten or more). Guides do the paddling, so a grandparent who isn't going to fight a rapid can come and just sit.</p>
-          <p><strong>What makes it fail:</strong> the age minimum is a hard 4, and it's a boat with no backrest for an hour or two, so think about whether that's comfortable for Anne before assuming she can join.</p>
+          <p><strong>The one river trip a kindergartner can legally do.</strong> A calm guided float on the French Broad above the whitewater section, minimum age 4, one to two hours on the water, $59 a person ($56 each for ten or more). Guides do the paddling, so nobody has to fight a rapid.</p>
+          <p><strong>What makes it fail:</strong> the age minimum is a hard 4, and it's a boat with no backrest for an hour or two.</p>
           <p class="small">Ask your outfitter for that week's bacteria reading. The French Broad still spikes after heavy rain.</p>
           <div class="meta"><span class="tag mod">$59</span><span class="tag ash">Asheville</span><span class="tag kid">Age 4+</span></div>
         </div>
@@ -2603,7 +2919,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <p class="where">📍 2724 Memorial Hwy, Lake Lure · (828) 625-9983 · 50 min from Asheville</p>
           <p>The lake reopened to the public in April 2026 and fully to boaters and swimmers in mid-May, after twenty months closed for Helene debris removal. Boat tours and the beach are the draw, and it pairs naturally with a Chimney Rock morning.</p>
           <p><strong>What makes it fail, and this is the real one:</strong> water quality swings fast. A June 2026 sample came back at E. coli 488, a resample three days later passed, and Memorial Day weekend brought 7 to 10 inches of rain onto Hickory Nut Gorge. <strong>Check the town's posted weekly samples and don't swim within 48 to 72 hours of heavy rain.</strong> Beach and boat-tour prices weren't confirmable; call the town.</p>
-          <div class="meta"><span class="tag mod">Call for prices</span><span class="tag ash">Asheville</span><span class="tag gran">Grandma too</span><span class="tag kid">Hunter</span></div>
+          <div class="meta"><span class="tag mod">Call for prices</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span></div>
         </div>
       </div>
     </section>
@@ -2624,10 +2940,10 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
         <div class="card">
           <h4>Ripley's Aquarium of the Smokies</h4>
           <p class="where">📍 88 River Rd, Gatlinburg TN · (865) 430-8808 · 2 to 2½ hr from Asheville</p>
-          <p>The nearest real aquarium and the reliable answer when the mountains are socked in: a shark tunnel with a moving walkway, penguins, touch tanks. Flat, paved, indoor and fully accessible, which makes it one of very few big-ticket outings that works properly for Anne.</p>
+          <p>The nearest real aquarium and the reliable answer when the mountains are socked in: a shark tunnel with a moving walkway, penguins, touch tanks. Flat, paved, indoor and fully accessible, with no walking to speak of.</p>
           <p><strong>What makes it fail:</strong> the drive. I-40 through the Pigeon River Gorge is open but <strong>still one lane each way at 35 mph</strong>, with full four-lane restoration not projected until autumn 2028. Add 30 to 45 minutes to any estimate and check NCDOT the morning of.</p>
           <p class="small">Reported 2026 pricing clusters around $40–50 adult, $25–32 child 6–11, $10–15 toddler 2–5, free under 2, but the price table wouldn't render, so confirm.</p>
-          <div class="meta"><span class="tag mod">~$40–50</span><span class="tag ash">Asheville</span><span class="tag gran">Grandma too</span><span class="tag kid">Hunter</span><span class="tag indoor">Indoor</span></div>
+          <div class="meta"><span class="tag mod">~$40–50</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span><span class="tag indoor">Indoor</span></div>
         </div>
         <div class="card">
           <h4>Dollywood</h4>
@@ -2647,8 +2963,8 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <h4>Apple season at Sky Top Orchard</h4>
           <p class="where">📍 1197 Pinnacle Mountain Rd, Zirconia · (828) 692-7930 · 40 min from Asheville</p>
           <p>The classic autumn day here: pick-your-own apples, hayrides, farm animals, cider donuts and a picnic view. <strong>No gate admission</strong>, you just pay for what you pick, and a large picking bag has run around $30. Open daily 9:00am–5:00pm from early August through late November.</p>
-          <p><strong>Pair it with the Apple Festival</strong> in Hendersonville over Labor Day weekend, which is four free days of closed-off Main Street, a kids' carnival, music stages and the King Apple Parade. Flat, paved, benches everywhere, so it's one of the rare big days that costs nothing and works for Anne.</p>
-          <div class="meta"><span class="tag cheap">~$30 a bag</span><span class="tag free">Festival free</span><span class="tag ash">Asheville</span><span class="tag gran">Grandma too</span><span class="tag kid">Hunter</span><span class="tag dog">Dog OK</span></div>
+          <p><strong>Pair it with the Apple Festival</strong> in Hendersonville over Labor Day weekend, which is four free days of closed-off Main Street, a kids' carnival, music stages and the King Apple Parade. Flat, paved and benches everywhere, so it's one of the rare big days that costs nothing.</p>
+          <div class="meta"><span class="tag cheap">~$30 a bag</span><span class="tag free">Festival free</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span><span class="tag dog">Dog OK</span></div>
         </div>
       </div>
       <div class="callout warn"><strong>Gone, so don't drive to it.</strong> Carolina Nights dinner theatre in Maggie Valley (3732 Soco Rd) appears closed as of mid-2026 with no upcoming shows listed, and there is no comparable family dinner show left in Maggie Valley. Drop it from any plan.</div>
@@ -2689,7 +3005,6 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
         <li><strong>NC Arboretum Winter Lights:</strong> tickets go on sale October 1 at noon.</li>
       </ul>
 
-      <div class="callout tip"><strong>The subset that works for Anne as well.</strong> Chimney Rock via the elevator, the WNC Nature Center, Ripley's Aquarium, both railroad excursions and the Polar Express, Biltmore's grounds and Candlelight, the Blue Heron float, the Apple Festival on flat Main Street, and a Tourists game with seats behind the plate. Everything else on this tab involves grades, stairs, gravel or heights.</div>
     </section>
     <p class="backtop"><a href="#home">↑ All the tabs</a></p>
   </div>
@@ -2943,7 +3258,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <p>Monthly Affordable Vaccine Clinics with services in the $10 to $15 range, held at rotating community locations. Their own spay/neuter is $175 for a female dog and $150 for a male, including a one-year rabies, pain medication and an e-collar, with a $30 deposit at booking.</p>
           <p><strong>Ask about the income voucher first.</strong> Income-qualified households can have the surgery fully covered. Weight limits apply: 12 weeks and over, 2.5 to 65 lb, no brachycephalic breeds.</p>
           <p class="small">For plain vaccines with no appointment, PetVet runs walk-in clinics inside Tractor Supply at 14 Old Brevard Rd, with rabies around $22 and DHPP around $32 and no office visit fee.</p>
-          <div class="meta"><span class="tag cheap">$10–$22 vaccines</span><span class="tag free">Free w/ voucher</span><span class="tag ash">Asheville</span><span class="tag dog">Monty</span></div>
+          <div class="meta"><span class="tag slide">Income voucher</span><span class="tag cheap">$10–$22 vaccines</span><span class="tag free">Free w/ voucher</span><span class="tag ash">Asheville</span><span class="tag dog">Monty</span></div>
         </div>
         <div class="card">
           <h4>Macon County and the plateau</h4>
@@ -2970,14 +3285,14 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
     <div class="guidehead">
       <p class="kicker">August 2026 through July 2027</p>
       <h2 class="guidetitle" style="font-family:var(--serif);color:var(--navy)">The calendar</h2>
-      <p class="homeintro">Every dated item says whether the organiser confirmed it or whether it's a pattern from previous years. That distinction is the whole point of this tab: a confirmed date you can plan around, and a pattern is a reason to make a phone call. Two things are cancelled and two more are unresolved, and those are flagged too.</p>
+      <p class="homeintro">Every dated item says whether the organiser confirmed it or whether it's a pattern from previous years. That distinction is the whole point of this tab: a confirmed date you can plan around, and a pattern is a reason to make a phone call. One thing is cancelled outright and several more are unresolved, and those are flagged too.</p>
     </div>
 
     <div class="onething">
       <p class="otk">The only hard deadline on this page</p>
       <h3>October 1, noon: Winter Lights tickets go on sale</h3>
-      <p>The NC Arboretum's Winter Lights runs <strong>November 13, 2026 to January 3, 2027</strong>, and the organiser states tickets go on sale <strong>October 1 at 12:00 noon</strong>. It sells out. It's a paved loop through lit gardens, historically stroller and wheelchair navigable, which makes it one of very few December evening outings that works for Anne as well as Hunter.</p>
-      <p>Prices for this season aren't published yet. Put the on-sale moment in a phone reminder now, and call (828) 665-2492 in early October. <strong>This is a Grandpa item, not a cheap night.</strong></p>
+      <p>The NC Arboretum's Winter Lights runs <strong>November 13, 2026 to January 3, 2027</strong>, and the organiser states tickets go on sale <strong>October 1 at 12:00 noon</strong>. It sells out. It's a paved loop through lit gardens, historically stroller and wheelchair navigable, which makes it one of very few December evening outings that needs almost no walking.</p>
+      <p>Prices for this season aren't published yet. Put the on-sale moment in a phone reminder now, and call (828) 665-2492 in early October. It is a treat rather than a cheap night.</p>
     </div>
 
     <nav class="toc">
@@ -3013,6 +3328,14 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <div class="meta"><span class="tag free">Free</span><span class="tag date">Confirmed</span><span class="tag high">Highlands</span><span class="tag gran">Grandma too</span><span class="tag kid">Hunter</span></div>
         </div>
         <div class="card">
+          <h4>Free to enter the Mountain State Fair, and it closes August 28</h4>
+          <p class="where">📍 Enter online at ncmsf.fairwire.com · fair runs September 11–20, Fletcher</p>
+          <p><strong>Entering a youth general exhibit is free</strong> for North Carolina residents, and <strong>you do not need to be in 4-H to enter</strong>. The deadline is <strong>Friday 28 August, 11:55pm</strong>, online only. Cooking closes on the 14th and clogging on the 21st.</p>
+          <p><strong>There are non-competitive categories for children aged 5 and under:</strong> seed art, jewellery, crafts and painted rocks. From age 6 there are eighteen categories including <strong>Building Blocks</strong> and <strong>Penmanship</strong>, which are things a small child already does at the kitchen table.</p>
+          <p class="small">Register her in her own name, not yours. For help entering, Jordan English on (828) 255-5522. Free entry is from the fair's own announcement rather than the catalogue itself, so confirm if it matters.</p>
+          <div class="meta"><span class="tag free">Free to enter</span><span class="tag date">Closes Aug 28</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span></div>
+        </div>
+        <div class="card">
           <h4>Asheville Humane's vaccine clinic, August 18</h4>
           <p class="where">📍 Porvenir Cultural Center, 17 Westside Dr · 10:00am–2:30pm · services $10–$15</p>
           <p>Their monthly affordable vaccine clinic. Also free to attend that month: a Poképaws adoption event on August 7 and an Open House on August 26 from 2:00 to 4:00pm.</p>
@@ -3039,6 +3362,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
             <tr><td><span class="mo">Aug 15</span></td><td>Highlands Nature Center's last day before renovation</td><td>Highlands</td><td>Free</td><td>Confirmed</td></tr>
             <tr><td><span class="mo">Aug 18</span></td><td>Affordable vaccine clinic, 10:00–2:30</td><td>Porvenir Center, Asheville</td><td>$10–15</td><td>Confirmed</td></tr>
             <tr><td><span class="mo">Aug 25</span></td><td><strong>National Park Service fee-free day</strong> (NPS 110th birthday)</td><td>Great Smoky Mountains</td><td>Free</td><td>Confirmed</td></tr>
+            <tr><td><span class="mo">Aug 28</span></td><td><strong>Mountain State Fair youth exhibit entries close</strong>, 11:55pm, online. Free to enter, no 4-H membership needed.</td><td>ncmsf.fairwire.com</td><td>Free</td><td>Confirmed</td></tr>
             <tr><td><span class="mo">Sep 4–7</span></td><td>NC Apple Festival, four days on closed Main Street</td><td>Hendersonville</td><td>Free entry</td><td>Confirmed</td></tr>
             <tr><td><span class="mo">Sep 4</span></td><td>Groovin' on the Green, season finale</td><td>Village Green, Cashiers</td><td>Free</td><td>Confirmed</td></tr>
             <tr><td><span class="mo">Sep 11–13</span></td><td>Goombay Festival</td><td>The Block, Asheville</td><td>Historically free</td><td>Dates confirmed</td></tr>
@@ -3191,6 +3515,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
       <p class="otk">One free card, biggest single saving on the list</p>
       <h3>The Buncombe County library card</h3>
       <p>Free, one visit to <strong>Pack Memorial, 67 Haywood St, (828) 250-4700</strong>, and it immediately unlocks the ZOOM Pass: <strong>four free attraction visits a month</strong> across thirteen partners including the WNC Nature Center, the NC Arboretum, the Asheville Art Museum, the Asheville Museum of Science, Hands On! children's museum, the Cradle of Forestry, Well Played board game café and the Asheville Symphony.</p>
+      <p><strong>New for 2026:</strong> the ZOOM Pass now also includes a <strong>free day pass to any of the five Buncombe YMCA branches, for up to four people of any age</strong>. Bring ID and sign a waiver. That's the way to try the Y before applying for anything.</p>
       <p>The same card also gets you free Kanopy and Hoopla streaming, Libby, the NC Kids Digital Library, LinkedIn Learning, language courses in 110-plus languages, and a <strong>free two-week loan of an unlimited-data mobile hotspot</strong>. Call first to check what ID and proof of address they want before you drive in.</p>
     </div>
 
@@ -3200,6 +3525,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
       <a href="#help-kid"><span class="ic">🎒</span> Pre-K, school meals, childcare</a>
       <a href="#help-health"><span class="ic">🩺</span> Health and dental</a>
       <a href="#help-bills"><span class="ic">🧾</span> Bills and crisis help</a>
+      <a href="#help-slide"><span class="ic">🗝️</span> Sliding scale, and what to ask for</a>
       <a href="#help-gaps"><span class="ic">❓</span> What still needs a phone call</a>
     </nav>
 
@@ -3307,14 +3633,35 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <p class="where">📞 (828) 251-5910 · ymcawnc.org</p>
           <p>Separate from membership, and free. <strong>Safety Around Water</strong> is not a swim lesson: it's a four-hour course spread over several days teaching "Jump, Push, Turn, Grab" and "Swim, Float, Swim" for accidental entry into water, plus pool and boating safety. It's donation-funded and runs through schools and community partners rather than at fixed branches, so <strong>call to find the next session</strong>.</p>
           <p>On membership: the Y states plainly that it does not turn anyone away for inability to pay, and there's an online "estimate your rate" tool before you fill in any application. Assistance applies to membership, programmes, swim lessons, youth sports, childcare and camp.</p>
-          <div class="meta"><span class="tag free">Free course</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span></div>
+          <div class="meta"><span class="tag slide">Income-based</span><span class="tag free">Free course</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span></div>
         </div>
         <div class="card">
-          <h4>4-H, the cheapest structured kids' programme there is</h4>
-          <p class="where">📍 Macon County, 193 Thomas Heights Rd, Franklin (828) 349-2046 · Buncombe, 49 Mount Carmel Rd (828) 255-5522</p>
-          <p><strong>Macon County is the county Highlands sits in</strong>, and its Extension office runs named 4-H clubs with real standing times: Macon 4-H Beekeepers on Wednesdays at 5:30pm and 4-H Top Chefs on Tuesdays 3:45–5:45pm. Offices open Monday to Friday 8:00–5:00.</p>
-          <p><strong>Ask specifically about Cloverbuds</strong>, the 4-H track for the youngest children, since neither county page lists it. Club fees aren't published; 4-H enrolment is typically free or a nominal county fee, but confirm rather than assume. Extension offices also run free family programming outside 4-H (gardening, food preservation, nutrition) worth asking about in the same call.</p>
-          <div class="meta"><span class="tag free">Free or nominal</span><span class="tag high">Highlands</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span></div>
+          <h4>Cloverbuds: 4-H for the youngest children</h4>
+          <p class="where">📍 Enrol free at v2.4honline.com · ages 5, 6 and 7</p>
+          <p><strong>Enrolling in NC 4-H is free.</strong> Buncombe states it outright: no fee to become a member. Projects and camps cost extra, but membership itself costs nothing.</p>
+          <p><strong>Cloverbuds is ages 5 to 7 in North Carolina</strong>, not 5 to 8 as most parenting sites say (that's other states). The whole point is that it is <strong>non-competitive</strong>: no placings, no awards, no judged record books. Presentations exist but only "for fun." <strong>Nobody wins and nobody loses, so a five-year-old cannot fail at it.</strong> Activities run to crafts, cooking, gardening, simple science, animals and community service.</p>
+          <p><strong>The rule most likely to trip you up:</strong> 4-H age is fixed at <strong>1 January</strong> and doesn't change during the year. A child must already be 5 on 1 January to enrol for that year. If Hunter turned 5 after 1 January 2026, she isn't eligible until <strong>1 January 2027</strong>, and she doesn't become eligible on her birthday. Worth knowing before you call, so a "come back in January" doesn't land as a no.</p>
+          <p><strong>The other thing to plan for:</strong> this is not drop-off childcare. Cloverbud sessions expect a parent or guardian to stay.</p>
+          <p class="small">Enrolment is a parent-managed family account: birth date, school, a health form, a code of conduct. The <strong>photo and media release is optional</strong> and she can still take part if you decline it. County staff approve the enrolment, so allow a few days.</p>
+          <div class="meta"><span class="tag free">Free to enrol</span><span class="tag high">Highlands</span><span class="tag ash">Asheville</span><span class="tag kid">Ages 5–7</span></div>
+        </div>
+        <div class="card">
+          <h4>Which county office actually runs something</h4>
+          <p class="where">📍 The three Extension offices, and they are not equal</p>
+          <p><strong>Buncombe is the strongest, and it's the call to make first.</strong> 49 Mount Carmel Rd, Suite 102, Asheville. Agent <strong>Jordan English, (828) 255-5522</strong>. No standing Cloverbuds club is published, but a lot is open to ages 5–18: a <strong>free Pumpkin Project</strong> with a free supply kit (seeds, soil, fertiliser, trowel; register April, due end of September) and a <strong>free Holiday Crafting Workshop</strong> in December. Paid projects run $20 for a small garden, $50 for chicks, $60 for rabbits.</p>
+          <p><strong>Jackson is the only one confirmed to run Cloverbud-named programming.</strong> 876 Skyland Dr, Suite 6, Sylva. Agent <strong>Rebekah Davis, (828) 586-4009</strong>, open to 4:30pm. They've run a "4-H Cooking: Clover-buds! (ages 5–7)" series, and there's a <strong>Jackson 4-H Community Club for ages 5–10</strong> on the 1st and 3rd Wednesdays, 2:00–2:45pm, aimed at the youngest children and homeschoolers.</p>
+          <p><strong>Macon, which is the county Highlands sits in, publishes no Cloverbuds group at all.</strong> Its only activity open under age 9 is a horse club that effectively needs access to a horse. Call the 4-H agent directly on <strong>(828) 349-2226</strong> (faster than the main office line) and ask whether one is forming. A county with no published club will often start one if two or three families ask.</p>
+          <p class="small">Costs for individual Macon and Jackson clubs aren't published anywhere; Jackson's website is mid-migration. Ask when you call.</p>
+          <div class="meta"><span class="tag free">Free to enrol</span><span class="tag high">Highlands</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span></div>
+        </div>
+        <div class="card">
+          <h4>Free nutrition classes, and a free soil test</h4>
+          <p class="where">📍 EFNEP · Buncombe educator Amanda Bremseth, (828) 255-5522 ext 4862</p>
+          <p><strong>EFNEP</strong> is free nutrition education for families with children, income guidelines apply, delivered as a series of six to twelve weekly hands-on cooking classes. Graduates get a cookbook. It runs at WIC clinics, Head Start centres and food pantries, <strong>and home-based individual instruction is available</strong>, which matters when childcare is the obstacle. Online classes run in English and Spanish.</p>
+          <p>Buncombe has a named educator who teaches in schools and also runs classes for adults with children at home. Macon is on the regional list but publishes no staff. Jackson's coverage is contradictory across two official sources, so ask.</p>
+          <p><strong>Soil testing is free from 1 April to 30 November</strong> and $5 a sample after that. Buncombe keeps sample boxes <strong>outside the front door 24/7</strong>, so you don't have to arrive during office hours. Samples must physically reach the Raleigh lab by 30 November; a postmark doesn't count.</p>
+          <p class="small">Buncombe also runs a free Garden Helpline, Monday, Tuesday and Thursday 10:00–2:00 through late October, on (828) 250-4878, and takes emailed photos any time at buncombemg@gmail.com.</p>
+          <div class="meta"><span class="tag free">Free</span><span class="tag slide">Income-based</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span></div>
         </div>
         <div class="card">
           <h4>A birthday party for $40, or nothing</h4>
@@ -3323,6 +3670,23 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <p><strong>Every other city park shelter is first come, first served and free</strong>, with a two-hour limit, which is a whole party if you turn up early with a cooler.</p>
           <p><strong>Book at least 4 days ahead</strong>, and no more than 90. Two cautions: the French Broad River Park and Carrier Park shelters still appear on the rental list even though that riverfront corridor is wrecked, so call before booking either. <strong>Jake Rusher and Malvern Hills are the safe picks</strong>, and both are already in this guide as working playgrounds.</p>
           <div class="meta"><span class="tag cheap">$40 or free</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span></div>
+        </div>
+        <div class="card">
+          <h4>Free help in Highlands itself, and every bit of it is free</h4>
+          <p class="where">📍 The Literacy &amp; Learning Center, 675 S 4th St, Highlands · (828) 526-0863 · Mon–Fri 9:30–5:30</p>
+          <p>Start here on the Highlands side, because <strong>every programme they run is free of charge</strong>: a Pre-K programme for ages 3 to 4, <strong>after-school programmes and summer camps</strong>, maths test prep, science activities, ESL classes, and bilingual parent resources.</p>
+          <p><strong>They also run Dolly Parton's Imagination Library for Macon County</strong>, free books posted monthly from birth to age five.</p>
+          <p>Free after-school care and summer camp in town is the biggest childcare lever on the plateau, and it needs no income paperwork. Email Info@TheLiteracyandLearningCenter.org or just walk in.</p>
+          <div class="meta"><span class="tag free">All free</span><span class="tag high">Highlands</span><span class="tag kid">Hunter</span></div>
+        </div>
+        <div class="card">
+          <h4>Macon County Head Start and NC Pre-K</h4>
+          <p class="where">📍 Macon Program For Progress · <strong>(828) 524-4471</strong> · Franklin</p>
+          <p>This is the agency that runs Head Start, NC Pre-K and energy assistance for Macon County, the county Highlands sits in. Its own website wouldn't load, but a public pre-K directory lists two Head Start sites and a working number:</p>
+          <p><strong>New Horizons I</strong>, 26 East Orchard View Lane, Franklin, and <strong>New Horizons II</strong>, 82 East Orchard View Lane, Franklin. Both on <strong>(828) 524-4471</strong>.</p>
+          <p><strong>Head Start serves ages 3 and 4</strong> (three by September 1 to apply). Families must meet poverty guidelines, and <strong>children in families receiving TANF or SSI are automatically eligible</strong>.</p>
+          <p class="small">Addresses and details come from a third-party directory rather than the agency, so confirm on the call. The energy assistance side is worth asking about in the same conversation regardless of Hunter's age.</p>
+          <div class="meta"><span class="tag free">Free if eligible</span><span class="tag high">Highlands</span><span class="tag kid">Hunter</span></div>
         </div>
         <div class="card">
           <h4>The other things one phone call covers</h4>
@@ -3362,21 +3726,21 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
           <p>A Federally Qualified Health Center with primary care, paediatrics, women's health, dental, behavioural health and an on-site pharmacy under one roof. They run a <strong>sliding discount programme based on household size and income</strong>, accept uninsured patients, take Medicare and Medicaid, and provide free interpretation.</p>
           <p><strong>What to say on the phone:</strong> that you want to become a new patient and apply for the sliding scale, and ask what income documents to bring. Their hours aren't published anywhere.</p>
           <p class="small">Second location at Hominy Valley, 1914 Smokey Park Hwy, Candler, same main number. Third at McDowell, 136 Creekview Ct, Marion, (828) 583-6733.</p>
-          <div class="meta"><span class="tag cheap">Sliding scale</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span></div>
+          <div class="meta"><span class="tag slide">Sliding scale</span><span class="tag cheap">Sliding scale</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span></div>
         </div>
         <div class="card">
           <h4>MAHEC sliding-scale dental</h4>
           <p class="where">📍 121 Hendersonville Rd, Asheville · (828) 257-4400 · Mon–Fri 8:00–5:00</p>
           <p>A teaching dental practice with a published sliding scale for patients with less ability to pay: cleanings, fillings, crowns, dentures, root canals, gum treatment, and dental care under general anaesthetic arranged through a hospital when appropriate.</p>
           <p><strong>Ask explicitly about the sliding scale when you call</strong>, and confirm two things their website doesn't state: whether they're taking new paediatric patients, and whether they accept Medicaid.</p>
-          <div class="meta"><span class="tag cheap">Sliding scale</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span></div>
+          <div class="meta"><span class="tag slide">Sliding scale</span><span class="tag cheap">Sliding scale</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span></div>
         </div>
         <div class="card">
           <h4>Blue Ridge Health, the second option</h4>
           <p class="where">📞 (828) 692-4289 · Hendersonville-based, clinics across WNC</p>
           <p>A community health centre network running since 1963: family medicine, dentistry, behavioural health, women's health, paediatric specialty care, pharmacy, nutrition and school-based clinics. They accept new patients.</p>
           <p><strong>Worth a call if WNCCHS has a wait.</strong> Ask which clinic is nearest and what their sliding fee scale requires, because individual addresses, hours and fee details aren't listed on their main page.</p>
-          <div class="meta"><span class="tag cheap">Sliding scale expected</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span></div>
+          <div class="meta"><span class="tag slide">Sliding scale</span><span class="tag cheap">Sliding scale expected</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span></div>
         </div>
         <div class="card">
           <h4>The mental-health layer</h4>
@@ -3412,18 +3776,134 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
 
     <hr class="divider">
 
+    <section class="section" id="help-slide">
+      <p class="kicker">The words matter more than the paperwork</p>
+      <h2><span class="ic">🗝️</span> Sliding scale, and exactly what to ask for</h2>
+      <p class="lede">These all cost real money at list price and all have a published route to paying less. Knowing a scheme's internal name is usually what unlocks it, so each one below gives you the sentence to say. Where no proof of income is needed, it says so, because that changes everything.</p>
+      <div class="grid cols-2">
+        <div class="card">
+          <h4>The YMCA, and the word is "Y-Access"</h4>
+          <p class="where">📍 Seven branches · Reuter Family YMCA, 3 Town Square Blvd (828) 651-9622 · aid line (828) 251-5910</p>
+          <p><strong>One application covers membership, swim lessons, youth sports, day camp and afterschool.</strong> Nothing else here has that reach. Their own words: "We do not turn away anyone for the inability to pay."</p>
+          <p><strong>Start online, not on the phone:</strong> there's an income-based rate estimator on their site. Put in household size and income and it gives you your actual rate before you speak to anyone.</p>
+          <p><strong>One quirk:</strong> a child who qualifies for help on membership <em>automatically</em> qualifies on swim lessons, which otherwise cost $84 a session.</p>
+          <p class="small">Childcare is the exception: you must apply for the county voucher first, and it needs 30+ hours of work or full-time study. That requirement doesn't apply to membership or lessons.</p>
+          <div class="ask"><b>What to say</b>"I want to apply for Y-Access. Can you walk me through the income-based rate estimator?"</div>
+          <div class="meta"><span class="tag slide">Income-based</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span></div>
+        </div>
+        <div class="card">
+          <h4>SOAR, and the trick that stops you missing out</h4>
+          <p class="where">📍 Asheville Parks &amp; Rec · soar@ashevillenc.gov · (828) 259-5800</p>
+          <p>Covers youth camps, afterschool, and Fun Day Out on teacher workdays. <strong>You qualify if the household gets free or reduced lunch, SNAP, a housing voucher, Medicaid, SSI or SSDI.</strong></p>
+          <p><strong>The trick:</strong> a SOAR application does not register you for anything. Camps fill first-come, and approval takes up to three weeks. <strong>So register and pay while the application is pending</strong>, and if it's approved the difference comes back as account credit. Don't wait.</p>
+          <p><strong>And it lasts two years.</strong> Apply once, benefit twice. List price for day camp is $70 a week for city residents.</p>
+          <div class="ask"><b>What to say</b>"I want to submit a SOAR application. My household receives [SNAP / Medicaid / free lunch]."</div>
+          <div class="meta"><span class="tag slide">Income-based</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span></div>
+        </div>
+        <div class="card">
+          <h4>Blue Ridge Health, if paperwork is the obstacle</h4>
+          <p class="where">📍 (828) 692-4289 · <strong>Behavioral Health Macon, 674 Highlands Rd, Franklin (828) 349-0001</strong></p>
+          <p><strong>This is the one clinic in the region that accepts a written self-declaration of income.</strong> No pay stubs, no tax return. You sign a form and write your own letter, and it's valid for 180 days. If gathering documents is what stops you, start here rather than anywhere else.</p>
+          <p><strong>At the lowest tier</strong> (household of two, up to about $21,640): medical $25, behavioural health $5, basic dental $50, <strong>adult or paediatric</strong>. Their fee schedule was updated in January 2026.</p>
+          <p class="small">They have a behavioural health site in Franklin, which is the closest thing to sliding-scale mental health on the Highlands side.</p>
+          <div class="ask"><b>What to say</b>"I want to apply for Discount Services. I don't have standard proof of income. Can I do a Self-Declaration of Income?"</div>
+          <div class="meta"><span class="tag slide">No documents needed</span><span class="tag high">Highlands</span><span class="tag ash">Asheville</span></div>
+        </div>
+        <div class="card">
+          <h4>WNC Community Health, with the actual numbers</h4>
+          <p class="where">📍 257 Biltmore Ave, Asheville · (828) 285-0622 · Mon–Fri 7:30am–6:00pm</p>
+          <p>Medical, dental, behavioural health and pharmacy in one building on one application. Their scale took effect March 2026, so it's current.</p>
+          <p><strong>At the lowest level</strong> (household of two, up to $21,640 a year): <strong>a medical visit is $15, a nurse or phone visit is $0, behavioural health is $5, and a dental cleaning is $35.</strong> Medications are cost plus $4.</p>
+          <p><strong>Documents are required here</strong>, unlike Blue Ridge Health: photo ID plus any one of two recent pay stubs, a benefits award letter, a tax return, or two bank statements. Reapply yearly, because letting it lapse triggers a $50 grace fee.</p>
+          <div class="ask"><b>What to say</b>"I want to apply for the Sliding Discount Program. Can I book time with a Certified Application Counselor to bring my documents in?"</div>
+          <div class="meta"><span class="tag slide">Sliding scale</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span></div>
+        </div>
+        <div class="card">
+          <h4>MAHEC dental, and why "sliding scale" gets a blank look</h4>
+          <p class="where">📍 123 Hendersonville Rd, Asheville · (828) 252-4290 · <strong>Patient Financial Advocate (828) 771-3507</strong></p>
+          <p><strong>MAHEC doesn't call it a sliding scale. It's the "Financial Care Program."</strong> Ask for the wrong thing and you may get told there isn't one. As a National Health Service Corps site, their position is that nobody is denied care for inability to pay.</p>
+          <p><strong>The catch that will waste a morning if you don't know it:</strong> the Biltmore dental clinic takes a very limited number of new patients, and to get a new-patient appointment <strong>you must call on the first Friday of the month</strong>, first come first served.</p>
+          <p class="small">Whether they take paediatric patients and Medicaid for dental isn't published. Ask both on the call. No fee tiers are published either, so don't plan around a number.</p>
+          <div class="ask"><b>What to say</b>"I'd like to speak to a Patient Financial Advocate about the Financial Care Program and get the application."</div>
+          <div class="meta"><span class="tag slide">Financial Care Program</span><span class="tag ash">Asheville</span></div>
+        </div>
+        <div class="card">
+          <h4>Children's dental on the Highlands side</h4>
+          <p class="where">📍 Macon County Public Health "Molar Roller" · <strong>(828) 349-2513</strong></p>
+          <p>A <strong>mobile dental clinic for under-19s</strong> that travels around Macon County including Highlands. Accepting new patients on NC Medicaid, some private plans, and self-pay, and their own wording is that <strong>self-pay fees are based on family size and income</strong>.</p>
+          <p>There's a Child Dental Patient Packet to download and fill in beforehand, in English or Spanish, which saves time at the appointment.</p>
+          <p class="small">Tier amounts aren't published. The adult clinic is separate, at 108 Macon Center Drive, Franklin, (828) 349-2588.</p>
+          <div class="ask"><b>What to say</b>"I'm calling about the Molar Roller for my daughter. I'm self-pay. How do you set the fee for family size and income, and what should I bring?"</div>
+          <div class="meta"><span class="tag slide">Sliding scale</span><span class="tag high">Highlands</span><span class="tag kid">Hunter</span></div>
+        </div>
+        <div class="card">
+          <h4>Pisgah Legal Services, and don't screen yourself out</h4>
+          <p class="where">📍 (828) 253-0406 or 1-800-489-6144 · <strong>Highlands office, 348 South 5th St, (828) 575-1353</strong></p>
+          <p>Free civil legal help across both her counties: custody, eviction defence, benefits, domestic violence, consumer problems, and a low-income taxpayer clinic. Offices by appointment in <strong>Highlands, Franklin and Cashiers</strong> as well as Asheville and Hendersonville.</p>
+          <p><strong>They deliberately publish no income chart</strong>, and tell referring agencies in writing: don't try to work out whether someone qualifies, have them call. Different programmes run from 125% to 200% of the poverty level.</p>
+          <p><strong>Free tax return preparation is a separate line: (828) 210-3404.</strong></p>
+          <p class="small">They don't take criminal, personal injury, bankruptcy or property transactions.</p>
+          <div class="ask"><b>What to say</b>"I'd like to apply for legal help. I'm a single parent in [county] and it's about [custody / eviction / benefits]." Let them do the screening.</div>
+          <div class="meta"><span class="tag free">Free</span><span class="tag slide">Income-based</span><span class="tag high">Highlands</span><span class="tag ash">Asheville</span></div>
+        </div>
+        <div class="card">
+          <h4>The two with no proof of income at all</h4>
+          <p class="where">📍 Open Path · West Asheville Yoga (828) 350-1167</p>
+          <p><strong>Open Path Collective:</strong> household income under $100,000, <strong>self-certified at registration with nothing to prove</strong>. A one-off $65 lifetime membership, then $40 to $70 a session, or <strong>$30 flat with a supervised intern</strong>. Many members offer telehealth.</p>
+          <p><strong>West Asheville Yoga</strong> publishes its scale openly: $22 standard, <strong>$18 with the code SUPPORTEDRATE, $14 with SUPPORTEDRATE+</strong>. You just enter the code at checkout. Their own wording covers anyone with unstable income "living paycheck to paycheck," and they add that they don't assume anyone needs it.</p>
+          <p><strong>And Asheville Community Yoga is free outright</strong> if you can't pay, mats and props included.</p>
+          <div class="ask"><b>What to do</b>Nothing but click. No form, no conversation, no documents.</div>
+          <div class="meta"><span class="tag slide">No documents needed</span><span class="tag cheap">$14–$70</span><span class="tag ash">Asheville</span></div>
+        </div>
+        <div class="card">
+          <h4>Childcare: the voucher, and the co-pay formula</h4>
+          <p class="where">📍 Buncombe Child Care Subsidy, 40 Coxe Ave · <strong>(828) 250-5500</strong> · free referrals 877-752-5955</p>
+          <p>Ages 0 to 12, income limit <strong>200% of the poverty level</strong>: a household of two qualifies up to about <strong>$3,525 gross a month</strong>, a household of three up to $4,442.</p>
+          <p><strong>The co-pay is simply 10% of gross monthly income.</strong> That's the whole formula, and it's worth knowing before you call so the number isn't a surprise.</p>
+          <p><strong>Say the waiting-list part out loud.</strong> Funding is limited and there's often a queue, and applying is how you hold your place in it.</p>
+          <p class="small">Bring proof of employment or study, wage stubs, and Social Security numbers for everyone in the household.</p>
+          <div class="ask"><b>What to say</b>"I want to apply for the Child Care Subsidy and get on the waiting list."</div>
+          <div class="meta"><span class="tag slide">Income-based</span><span class="tag ash">Asheville</span><span class="tag kid">Hunter</span></div>
+        </div>
+        <div class="card">
+          <h4>Weatherization, and renters qualify</h4>
+          <p class="where">📍 Community Action Opportunities, 25 Gaston St, Asheville · <strong>(828) 252-2495</strong></p>
+          <p>The part most people miss: <strong>you don't have to own the house.</strong> Income at or below 200% of federal guidelines, <strong>or automatically eligible if anyone in the household got SSI, TANF or SNAP in the last twelve months</strong>.</p>
+          <p>Covers heating system testing, air sealing, insulation, ventilation, <strong>smoke alarms and carbon monoxide detectors</strong>, and replacing an energy-hog fridge.</p>
+          <p><strong>Priority goes to homes with young children</strong>, so a household with a kindergartner is in a priority category.</p>
+          <p class="small">You'll need twelve months of energy usage; ring Duke for a usage history if you don't have the bills.</p>
+          <div class="ask"><b>What to say</b>"I want to apply for Weatherization. I rent, and I received SNAP this year. Can you send me the application packet?"</div>
+          <div class="meta"><span class="tag slide">Income-based</span><span class="tag ash">Asheville</span></div>
+        </div>
+        <div class="card">
+          <h4>Cheap internet, and the dead programme to ignore</h4>
+          <p class="where">📍 Spectrum Internet Assist · Lifeline (800) 234-9473</p>
+          <p><strong>The Affordable Connectivity Program is dead</strong>, it stopped funding in 2024, so ignore any page telling you to apply for it.</p>
+          <p><strong>Spectrum Internet Assist is $25 a month</strong> for 57 Mbps with unlimited data, $20 activation, and <strong>no early termination fee</strong>. A cheaper $15 tier reportedly exists for households on the National School Lunch Programme or SSI, but that one couldn't be confirmed, so ask.</p>
+          <p><strong>School lunch is the eligibility route</strong>, which is exactly the hook a household with a school-age child has. If the school is a Community Eligibility school, the whole school qualifies and nobody has to prove anything individually.</p>
+          <p><strong>Lifeline</strong> takes $9.25 a month off phone or internet, and Medicaid or SNAP qualifies you automatically, which is far faster than income documents.</p>
+          <div class="ask"><b>What to say</b>"I want to apply for Spectrum Internet Assist. My child is in the National School Lunch Programme. Do I qualify for the $15 rate or the $25 rate?"</div>
+          <div class="meta"><span class="tag slide">Income-based</span><span class="tag ash">Asheville</span><span class="tag high">Highlands</span></div>
+        </div>
+        <div class="card">
+          <h4>Private school tuition, if it ever comes up</h4>
+          <p class="where">📍 NC Opportunity Scholarship · k12.ncseaa.edu</p>
+          <p>The largest single figure in this guide, and <strong>kindergarteners are eligible</strong>. Awards are tiered by household income: a household of two under about $40,034 can receive <strong>up to $7,942 a year</strong>; under about $80,068, up to $7,148.</p>
+          <p><strong>The priority window has closed for this school year, but the application stays open</strong> and late ones are considered monthly, in order received, as funds allow. So it's not too late to be in the queue.</p>
+          <div class="ask"><b>What to say</b>"I want to apply for an Opportunity Scholarship for a kindergartener. I know the priority period closed, but I understand applications are still considered monthly."</div>
+          <div class="meta"><span class="tag slide">Income-tiered</span><span class="tag ash">Asheville</span><span class="tag high">Highlands</span><span class="tag kid">Hunter</span></div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
     <section class="section" id="help-gaps">
       <p class="kicker">Named honestly rather than filled with guesses</p>
       <h2><span class="ic">❓</span> What still needs a phone call</h2>
       <p class="lede">These are real gaps. Every one of them was searched for and could not be confirmed from a working source, so rather than print something plausible and wrong, here is exactly what's missing and who to ring.</p>
+      <div class="callout tip"><strong>One gap closed since the first version.</strong> Macon County Head Start used to be listed here as unreachable. It now has a real number and two named sites, up in the Pre-K section: <strong>Macon Program For Progress, (828) 524-4471</strong>. The Literacy &amp; Learning Center in Highlands is up there too, and everything it runs is free.</div>
       <div class="grid cols-2">
-        <div class="card">
-          <h4>Macon County Pre-K and Head Start</h4>
-          <p class="where">📍 The Highlands-side gap</p>
-          <p><strong>Macon Program for Progress</strong> is the agency that runs Head Start, NC Pre-K and energy assistance for Macon County, which is the Highlands side. Every web address for it failed to resolve. It is a real and important agency and this is the biggest single hole in this tab.</p>
-          <p><strong>Chase it through Macon County government by phone.</strong> If Hunter is on the Highlands side, this is the call that matters most on this page.</p>
-          <div class="meta"><span class="tag high">Highlands</span><span class="tag kid">Hunter</span></div>
-        </div>
         <div class="card">
           <h4>WIC in all three counties</h4>
           <p class="where">📞 Buncombe Public Health (828) 250-5000</p>
@@ -3462,8 +3942,8 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
 
 <script>
 (function(){
-  var guides=['home','pick','now','ash','high','trip','rain','lau','gran','gpa','dog','cal','help'];
-  var fmap={free:'free',cheap:'cheap',ash:'ash',high:'high',gran:'gran',dog:'dog'};
+  var guides=['home','pick','now','ash','high','trip','rain','make','lau','gran','gpa','dog','cal','help'];
+  var fmap={free:'free',cheap:'cheap',ash:'ash',high:'high',gran:'gran',slide:'slide',dog:'dog'};
   var current='home', filter='all';
   var fbar=document.getElementById('filterbar');
   var fcount=document.getElementById('fcount');
@@ -3516,8 +3996,9 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
     ['2026-08-22','2026-08-22','🪕','Shindig on the Green','Pack Square Park, 7:00–10:00pm. Free.','#ash-free'],
     ['2026-08-25','2026-08-25','🏞️','National Park fee-free day','Smokies parking tags waived. Free elk, farm museum and the dog-legal river trail.','#cal-free'],
     ['2026-08-26','2026-08-26','🐾','Asheville Humane open house','2:00–4:00pm, free to attend.','#dog-vet'],
+    ['2026-08-28','2026-08-28','🏆','Mountain State Fair entries close, 11:55pm','Free to enter a youth exhibit, no 4-H needed. Painted rocks and building blocks count. ncmsf.fairwire.com','#cal-soon'],
     ['2026-08-29','2026-08-29','🪕','Shindig on the Green, season finale','Pack Square Park, 7:00–10:00pm. Free.','#ash-free'],
-    ['2026-09-04','2026-09-07','🍎','NC Apple Festival, Hendersonville','Four free days on closed Main Street. Flat, paved, benches. Works for Grandma.','#gpa-far'],
+    ['2026-09-04','2026-09-07','🍎','NC Apple Festival, Hendersonville','Four free days on closed Main Street. Flat, paved, benches everywhere.','#trip-hend'],
     ['2026-09-04','2026-09-04','🎸','Groovin’ on the Green, season finale','Village Green, Cashiers, 6:00–8:30pm, free.','#high-cash'],
     ['2026-09-11','2026-09-20','🎡','NC Mountain State Fair, Fletcher','Ten days of livestock barns, midway and grandstand shows. Call for prices.','#cal-table'],
     ['2026-09-11','2026-09-13','🥁','Goombay Festival, Asheville','The Block. Music, dance, food and craft vendors. Historically free to walk in.','#cal-table'],
@@ -3530,7 +4011,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
     ['2026-10-30','2026-10-30','🎃','Trick-or-Treat on the Green, Cashiers','Frank Allen Road, free.','#high-cash'],
     ['2026-10-31','2026-10-31','🎃','Treats on the Street, Waynesville','1 S Main St.','#cal-table'],
     ['2026-11-11','2026-11-11','🏞️','National Park fee-free day','Veterans Day. Smokies parking tags waived.','#cal-free'],
-    ['2026-11-13','2027-01-03','✨','Winter Lights, NC Arboretum','13th annual. Paved loop through lit gardens, works for Grandma.','#cal-free'],
+    ['2026-11-13','2027-01-03','✨','Winter Lights, NC Arboretum','13th annual. Paved loop through lit gardens, easy underfoot.','#cal-free'],
     ['2026-11-20','2026-11-20','🎄','Light the Night tree lighting, Waynesville','Downtown. Call (828) 456-3517 for the time.','#cal-table'],
     ['2026-11-26','2026-11-26','🦃','Gobble on the Green Turkey Trot, Cashiers','Village Green. Cost listed as TBC.','#cal-table'],
     ['2026-11-27','2027-02-07','💡','Lights on the Green, Cashiers','Nightly 5:00–7:00pm, free, through early February.','#high-cash'],
@@ -3633,7 +4114,6 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
     ['🌊','Little Tennessee River Greenway','FROG Quarters, Franklin · free','Flat paved miles with a playground AND a splash station. The best free three-generation stop in Franklin.','#trip-frank','out','half','mae','free','gdk','all','low'],
     ['🦌','Elk at Oconaluftee','Cherokee · $5 parking, free with a placard','Elk graze beside the visitor centre at dawn and dusk. The dog-legal river trail is right there.','#trip-cher','out','half','me','cheap','gdk','all','low'],
     ['🐿️','Brevard’s white squirrels','Brevard College campus · free','Park at Boshamer Gym and walk along King Creek. Then the free fish hatchery twenty minutes away.','#trip-brev','out','half','ma','free','gdk','all','low'],
-    ['🐟','The Pisgah fish hatchery','1401 Fish Hatchery Rd · free','Fifty-four raceways of trout. Bring quarters for the food dispensers: that is the whole magic.','#trip-brev','out','quick','ma','free','gk','all','low'],
     ['🏞️','Lake Tomahawk, Black Mountain','401 Laurel Circle Dr · free','A flat half-mile crushed-granite loop with benches and restrooms, and no bikes allowed on it.','#trip-syl','out','quick','mae','free','gdk','all','low'],
     ['🎢','Tallulah Gorge rim path','Tallulah Falls GA · $10 a carload','A whole day for ten dollars a car: paved rim path, two playgrounds and a swimming beach. Stay off the stairs.','#trip-ga','out','full','ma','cheap','gk','warm','med'],
     ['🐴','Dillard House parent-led pony ride','478 Franklin St, Dillard GA · $25','The one horseback option at this age: minimum age 3, and a parent walks alongside leading the horse.','#trip-ga','out','quick','ma','cheap','k','all','low'],
@@ -3656,12 +4136,12 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
     ['🎺','A free jam at Jack of the Wood','95 Patton Ave · no cover','Wednesday old-time at 5:00 and Sunday brunch at noon are the two you can bring Hunter to.','#lau-people','in','half','ae','free','ks','all','low'],
 
     /* ---- splurges ---- */
-    ['🚂','The Polar Express','Bryson City · from $33.52 a child','Book by early September. The 2025 season sold out before Halloween.','#gpa-train','in','half','ae','mod','gk','winter','low'],
+    ['🚂','The Polar Express','Bryson City · from $33.52 a child','Book by early September. The 2025 season sold out before Halloween.','#gpa-train','in','half','ae','mod','k','winter','low'],
     ['🧗','Chimney Rock','174 Chimney Rock Park Rd · $17 / $8','The elevator is running. Timed-entry reservations required, so book before you drive.','#gpa-best','out','half','ma','mod','k','all','med'],
     ['🚞','Tweetsie Railroad','Blowing Rock · $65 / $45 · 2 hr away','One admission covers everything: the steam train, the zoo, the rides and the shows.','#gpa-train','out','full','ma','mod','k','warm','med'],
     ['🪂','KidZip at the Adventure Center','85 Expo Dr, Asheville · $59 · ages 4–10','Nine ziplines built for this exact age, never more than about 25 feet up.','#gpa-air','out','half','ma','mod','k','all','high'],
     ['⚾','An Asheville Tourists game','30 Buchanan Pl · about $8–11','Cheap seats, a grass berm to roam, dollar hot dog nights and Friday fireworks.','#ash-pay','out','half','e','cheap','gk','summer','low'],
-    ['✨','Winter Lights','NC Arboretum · tickets on sale Oct 1','A paved loop through lit gardens, so it works for Grandma too. It sells out.','#cal-free','out','half','e','mod','gk','winter','low']
+    ['✨','Winter Lights','NC Arboretum · tickets on sale Oct 1','A paved loop through lit gardens, easy underfoot. It sells out.','#cal-free','out','half','e','mod','gk','winter','low']
   ];
 
   var pickState={env:'any',dur:'any',tod:'any',cost:'any',who:'any',level:'any'};
@@ -3682,7 +4162,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
     });
   }
 
-  /* live weather for BOTH home bases: the plateau is 2,000 ft up and often a different day */
+  /* live weather for BOTH towns: the plateau is 2,000 ft up and often a different day */
   function pickWeather(){
     var el=document.getElementById('pick-weather');
     if(!el||!window.fetch) return;
@@ -3730,7 +4210,7 @@ dl.facts dd { margin:2px 0 0; color:var(--ink-soft); }
       if(pickState.tod!=='any' && a[7].indexOf(pickState.tod)<0) return false;
       if(pickState.cost!=='any' && COSTRANK[a[8]]>COSTRANK[pickState.cost]) return false;
       if(pickState.who!=='any' && a[9].indexOf(pickState.who)<0) return false; /* who is never relaxed:
-                                                                                  Grandma can't hike */
+                                                                                  grandma-friendly stays grandma-friendly */
       if(!relax && pickState.level!=='any' && a[11]!==pickState.level) return false;
       return true;
     });
